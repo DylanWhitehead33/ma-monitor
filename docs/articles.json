@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-28T20:42:57.591924",
-  "totalArticles": 177,
-  "newToday": 8,
-  "duplicatesRemoved": 4,
+  "fetchedAt": "2026-11-29T21:07:21.033087",
+  "totalArticles": 168,
+  "newToday": 7,
+  "duplicatesRemoved": 5,
   "archiveDays": 30,
   "articles": [
     {
@@ -1501,6 +1501,19 @@
       "dateISO": "2026-11-06T08:00:00"
     },
     {
+      "title": "Azizi Acquires AED2.1bn in Construction Machinery and Assets - https://megaproject.com/",
+      "summary": "Azizi Acquires AED2.1bn in Construction Machinery and Assets https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWxLeXhUME1PeklPM1BrVDJZc0ZwYTFFQzJlVHhqNnJsb0RrREZTem5iWEVPdFBHX19XMDJWMGJNX3JwVERTNU1IZy02V0tXSFVRRjV2aFkyZndxWDFXcTZod3pLTXFOTGthaGR6MEJ1QWxQbUVWUkFQUENtS0V4cE1xbU9rQ05VQ2hVVzN0aHBRVnN2anBqQ05YOEJOOVQ5?oc=5",
+      "source": "https://megaproject.com/",
+      "category": "Precast Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 06, 2026",
+      "dateISO": "2026-11-06T08:00:00"
+    },
+    {
       "title": "Holcim Completes Burdett Acquisition to Expand Circular Construction in Australia - The Globe and Mail",
       "summary": "Holcim Completes Burdett Acquisition to Expand Circular Construction in Australia The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdE5ERURqY2RNM0xfcDRkSUs5clNab0lqLXVRem5ucWYta1VDTzJETUpDSU9kLXF5Ym1ZLTRLNjVpVU1ZS2VnZHFfd3EyVy0zaTc2WGVGTGxUdXFKZzA4WWFJWjNXWmVub05acmFjcEdUM21zaEdnMW0yRDNXRkc0X2JiUG0xQlloX1NqaUpaUjUtSy1EbHl5SS15Wl9QX0UxbzBaY3loOFNiU3NTcHdFQS1CSElMODhBM2l5YmVGaWR4eF8xa21FbHJuTW9ZNUVDSS1pZ1Ffd2hfZlJzdjQ3bFJLQURTc1d1RjZ5T21aSnVybVRM?oc=5",
@@ -2086,6 +2099,19 @@
       "dateISO": "2026-11-02T08:00:00"
     },
     {
+      "title": "CRH completes US$8.5bn Arcosa acquisition - CemNet.com",
+      "summary": "CRH completes US$8.5bn Arcosa acquisition CemNet.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd094M0UzU0NYT0dBNTlFYlFTbjRTWk5kV0N1dlIxdzRLNmtJc3NmYmJ1Wm5wQnRGbEZBZ3BabU9KdlB5WW0tT1lPRUt4cHdMQVRMc3lydEx2WWI1MWR2S2RPV1lQSW92SVpMYnlDcGEwR2FIaFJfOUp2MDJGYnlNNWJhZ2tDTkplbTVSYUZPQmo?oc=5",
+      "source": "CemNet.com",
+      "category": "CRH",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 02, 2026",
+      "dateISO": "2026-11-02T08:00:00"
+    },
+    {
       "title": "Cherat Cement signs deal to acquire 64.07% stake in Nimir Industrial Chemicals for Rs 24 billion - Profit by Pakistan Today",
       "summary": "Cherat Cement signs deal to acquire 64.07% stake in Nimir Industrial Chemicals for Rs 24 billion Profit by Pakistan Today",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRi1WZTRXcEZKbEk0Wm9JX1dlUkNDdEtXZTFpS2hvQzF3VUhzUW96VWFIaVo5d29lcGRZTk9sYl9rendBSFpZOFN5TzU4RmJVM3AtenZqOWs4VTg5REFTZkpXYkM2UVh5S0ZFa1ROdDdKX25uTFBMN2Zzd0hVNmFJWmF0TWxKVlh4ajNLZnE1Z21jSHdCU2t3R1F1Ylk0QjlSV3dPTkZiajZTb2FSdm9uV1lLTG9XT3I1UklWbERIQnpjNnROeW5uc1J1d0wzaDBXQ0MwXy1XTEpXV2FTcjlNZ1JR?oc=5",
@@ -2162,149 +2188,6 @@
       "value": "",
       "date": "Oct 31, 2026",
       "dateISO": "2026-10-31T07:00:00"
-    },
-    {
-      "title": "Terex acquires Keestrack - Pit & Quarry",
-      "summary": "Terex acquires Keestrack Pit & Quarry",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uOFZhaGhfaGJFQ3V6angtQ3BrdWZNMVRPSHJ4cy04VmhNbThKblp5c1MwWEF1RkhZTUJSTTVQNnVRMC1iaWF6WVZLVXI3Z0tjY19zY3R4WmFGZGVuVDVEX01PWXg?oc=5",
-      "source": "Pit & Quarry",
-      "category": "Pit & Quarry \u00b7 Aggregates",
-      "keywords": "Acquired",
-      "sector": "Aggregates",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T18:49:31"
-    },
-    {
-      "title": "Penny Stocks: CVAT, VRDR, AIBT, NXGB Highlight Acquisition Offers, BioAsphalt, AI Robotics and More... - openPR.com",
-      "summary": "Penny Stocks: CVAT, VRDR, AIBT, NXGB Highlight Acquisition Offers, BioAsphalt, AI Robotics and More... openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3h3dGl6b3RJdXk0a09HNmhsU0Q4SUhPNHlsd1JrMl91TGVia29oYXZmMnI5M0w2ZDR4Z0w5SUxTSEpFWjBjRll3aGVvTkVXSjlJWUtBdU0wY2tPbXpNYlhpazJNWk5CUzhPWk9PQnpxRk14VV8xVlg5RnlaTzgxVlJYSThtSHdaTWlzdjFyWFhoVHZF?oc=5",
-      "source": "openPR.com",
-      "category": "Paving Industry",
-      "keywords": "Acquired",
-      "sector": "Asphalt",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T15:48:03"
-    },
-    {
-      "title": "Terex signs definitive agreement to acquire Keestrack - News and Statistics - IndexBox",
-      "summary": "Terex signs definitive agreement to acquire Keestrack - News and Statistics IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWJQUEJuVkR0R1NTVEs5WGVhc0ZSUmlXTUd1Y2hfekFBektCMmtzREtQS1BBLUVMUDdLVmtGM0NFYUJkSjFlblRzczl3YTZlMTF4OXhoTk9FTXlDTkdqRm9LQWlDQWs0WGVmX0w4Sk1XbENWVWVYeGJ2d0loQ0Z0TEdaU0VtWno1a2FrN3Z3?oc=5",
-      "source": "IndexBox",
-      "category": "Aggregates Industry",
-      "keywords": "Acquired, To Acquire, Definitive Agreement",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T15:41:09"
-    },
-    {
-      "title": "Anup Engineering acquires 10% stake in Arvind GCC for \u20b910,000 - scanx.trade",
-      "summary": "Anup Engineering acquires 10% stake in Arvind GCC for \u20b910,000 scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGhGYmlvUE02LW5fZ0thWnhzR256Q2V4NVhiNjZ2Mlp6RjItemptTXNLcmJOUE1ReHBIUmdlb1JrdHZTWHZvckZna3ZpbDI5UmdlaWl5Y05GWUpPQUQ5ZHM4eWFRd0V6RXBBSS1WR0dGQ183b2hybzgtZTBtYjNJUTN3YVhrX1JESVh3ZWZPV3JuOUlvQjJJWmJqNFVhNGlONWxsbUFhSHJhRFhMLUE?oc=5",
-      "source": "scanx.trade",
-      "category": "GCC Cement",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T14:28:18"
-    },
-    {
-      "title": "Huaxin Shareholders Approve Acquisition of Holcim Philippines at Extraordinary Meeting - TipRanks",
-      "summary": "Huaxin Shareholders Approve Acquisition of Holcim Philippines at Extraordinary Meeting TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHQ2MHR3ekd3bDBYcVpFMjdZMnhoME5RR056Mlh4bU5lOVY1Ym00Zjg3NGI3ME1id2xFSktKcVZ2VDhWTWtDem1VTHRZS3FBM2RhYndzbmYyTkUzNEtGZGZaTkFnOVFhUEt5SHhqaWNiVTE3M2FiU2xPUjdYcUZ4bnV3cnl0c2w4aldBSTRZbmxTdm00d0R2SU12Y2E4R1pSNUdMZWxHOTZ4YWtBeFRvM1VxSGhYNXhMOFYzUGoyeGxtbjhSNkRMTXUyajFYS2xwN3FuVg?oc=5",
-      "source": "TipRanks",
-      "category": "Holcim",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T14:22:44"
-    },
-    {
-      "title": "Private Company\u2019s Incidental Benefit Cannot Invalidate Railway Land Acquisition for Public Purpose: Chhattisgarh High Court - Court Book",
-      "summary": "Private Company\u2019s Incidental Benefit Cannot Invalidate Railway Land Acquisition for Public Purpose: Chhattisgarh High Court Court Book",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLWRmVFhWTmZHeEthTXB1QjQ3U19XdjRmWjN6bDl0bjd5bGtCT0xHNTNYVkNpVm05NDZxQ0d4d2lrMEMzQmNfOG1EVWE5bllhcklNb3pXaVh2dDYxYUxhNXJ5RC04cGtrdERUMDVjcUg1LUN3Vy1iSVVmMWc3aDU2anBCcGNHSnlxd3pna1hGYmY5RkdKd09ieEFGM2dOUDJKcHhyREZ5bmJXOUZQczd0bWFBOVdzOFpwdmphQTJxMGc4N3FWR1IwQU92QkZxVTdzY2tEMmhHQ2cxdV9zcDBsR1ZR?oc=5",
-      "source": "Court Book",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T08:14:59"
-    },
-    {
-      "title": "Land Acquisition Can Be For 'Public Purpose' Even If Private Entity Derives Incidental Benefit:... - Live Law",
-      "summary": "Land Acquisition Can Be For 'Public Purpose' Even If Private Entity Derives Incidental Benefit:... Live Law",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc2dQazM4eTNTZWYtT3JjczNKc1JjMURTX2s0Q0lzeWRBMlZUYmRtbmcxaEQ4aHR1MkJRbGRDNkdUWEJHUTBsNUdEQ2FRY1k3QjctNnNFWjB3ZGZuNEt4U3JLRF9jd1lyVmtURzV6bHhiVnMzbU9PeWdqaXZtYnBaV0p1ZFVXTjRvb1FpYmJOYjBWSlNYem1MQzV6d0hsVGpMenFuLWtSdklLWE5HMERaTm9QYzBERW5qdk1sVUtOelZVZkhqamI3N1FYNmhsVVXSAc8BQVVfeXFMTXNnUGszOHkzU2VmLU9yY3MzSnNSYzFEU19rNENJc3lkQTJWVGJkbW5nMWhEOGh0dTJCUWxkQzZHVFhCR1EwbDVHRENhUWNZN0I3LTZzRVowd2RmbjRLeFNyS0RfY3dZclZrVEc1emx4YlZzM21PT3lnaml2bWJwWldKdWRVV040b29RaWJiTmIwVkpTWHptTEM1endIbFRqTHpxbi1rUnZJS1hORzBEWk5vUGMwREVuanZNbFVLTnpWVWZIampiNzdRWDZobFVV?oc=5",
-      "source": "Live Law",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T07:38:14"
-    },
-    {
-      "title": "Legacy Infrastructure Acquires Two New Mexico Businesses - Construction Owners",
-      "summary": "Legacy Infrastructure Acquires Two New Mexico Businesses Construction Owners",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUnVBSEJvTm9lZU9wamNqbXYxRkVJNGZhcEtCVXZCOG9hU2IzczFrMDlTcDFwdm5sZm9wbkUyR0RVUU5qck1ua0JDQmc4U1BkXzR6TDlBdFpoS1lESElQODJBSF85bUFDdjlmUlFHZkFrNW1Va3daMW1fMGp6dV9WMk1fTncxS0VkX2w1ZVFpNGRDM3AxUmc2YXJRbDM4VEU2TVR2REw4RDBac1ZIZXlSNUFzV2ZGU2lxc1lOQ2t3Q2VVLUNpTnh1VEtRQ0NSbWhvUzFCV0VMMlpqVTg?oc=5",
-      "source": "Construction Owners",
-      "category": "Ready-Mix Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T07:00:00"
-    },
-    {
-      "title": "DOJ Antitrust Division Partners With State AGs on Local Mergers - edhat",
-      "summary": "DOJ Antitrust Division Partners With State AGs on Local Mergers edhat",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzNhZWh6V3RVd3BhZXpEMGU2UUh6RjFfanpmVFFSRkdPYWZfdEJoTHY3ZDV6U0M4enotSVZWbENyZFM2ZUxHeVo2SmNSTDA4ZHZoZUdkay1uNkkzZzlIbkppRnVyeWZyQlE3Zmgxb2JEUE5yaG9GbGJRbHNmRVhoM1FnWUdLTm1fY2xyTkZuajhhT3BNOWJSbDlSU1BmT0RyQXVBdVR1a2JWR2x5V05IVlptMzJ4dXNFVXd3?oc=5",
-      "source": "edhat",
-      "category": "Cement Industry",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T07:00:00"
-    },
-    {
-      "title": "Coloray Seeks Shareholder Backing for Strategic Acquisition to Cement Control of Pigment Trader - TipRanks",
-      "summary": "Coloray Seeks Shareholder Backing for Strategic Acquisition to Cement Control of Pigment Trader TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQWZ5S05UUnZqQUQwSnRhVGVnTDVtc2NQSC1SNmVZTWc5dFhQOTlmSXhDV3d1MURyN2RsZEZkd3dldjdkZXYyY1c1UUF1c212RkpfOGUxLURKY2MtNVRHVDQ3S3l1M1pkT1h1TG9nRTh0MHJGY3c5MEFzYXgwdC1PcjhsUkliVUdacVRUT1FKdlNpWkNLa0owZjU0LVpzSnEtdFM5bkcwSTZ4YlpiSFJIYjBYVjQwVlJ2QmMtVWZoaDZNcGZieV96SnVmMTdkU2ZrVHVXWnVyVllYR1VROGRFaQ?oc=5",
-      "source": "TipRanks",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Oct 30, 2026",
-      "dateISO": "2026-10-30T03:58:20"
-    },
-    {
-      "title": "ACQUISITIONS & MERGERS NEWS: Antitrust Division provides update on merger collaboration with state authorities - VitalLaw.com",
-      "summary": "ACQUISITIONS & MERGERS NEWS: Antitrust Division provides update on merger collaboration with state authorities VitalLaw.com",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSEowSVZxRjZLeW12SmZoTjFGOEtVS08xTEJJNHl6eTBYN1FJRm1ZODg3ZUc0V2htSFBTMEpIZ2RBVElLQ2cxYUpUOUt1d3lHN29vLUpHNThoYV9fQk05WWVLV0JDTzlKdzk1UFhiY1REVWdKN093aEFNTm90QmRyMzloOEI4WHdjUUFWdWJmUlhQckg5cHlnMnFpSjF1aFQxM0hJTUhZZ0Z4ekpPVVcya1NUbnNHeXh4ejQyZEdrZ1RwZnA3R3ZYMW5qQnptdVBLMWdMNl9RcTVKX0R2SWNQUVJiN0ZWMWR0TzdMdlhFdXpqRUU3Mndib2dGdm5zUDlGNHg4MXBB?oc=5",
-      "source": "VitalLaw.com",
-      "category": "Asphalt Industry",
-      "keywords": "Acquired, Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Oct 29, 2026",
-      "dateISO": "2026-10-29T23:28:27"
     }
   ]
 }
