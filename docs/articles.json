@@ -1,10 +1,127 @@
 {
-  "fetchedAt": "2026-12-03T15:34:04.214309",
-  "totalArticles": 215,
-  "newToday": 37,
-  "duplicatesRemoved": 10,
+  "fetchedAt": "2026-12-04T21:20:23.268535",
+  "totalArticles": 229,
+  "newToday": 41,
+  "duplicatesRemoved": 14,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "Ukraine clears TCC\u2019s EUR750m Ivano-Frankivskcement deal - https://megaproject.com/",
+      "summary": "Ukraine clears TCC\u2019s EUR750m Ivano-Frankivskcement deal https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1VCa2NDd19OeTYyYzRoM2pOVUktNFN6SmVibzJfQWtGTUxyWEpGUW1HdEJsRVM1alRsdkVFY240UGkwMzd5TGRPXzkxNDV2N2FUV0h0Y3NFTF9rU2E2UUdLNzBab01CREdBdTRrQzdyX2tEVG5IRnQtMTU1TkVCcnJNSUs4aURtUnVEZUxIaURpWFAz?oc=5",
+      "source": "https://megaproject.com/",
+      "category": "Cement Industry",
+      "keywords": "",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T20:15:49"
+    },
+    {
+      "title": "AMCU approves acquisition of Ivano-Frankivskcement by one of world\u2019s largest cement manufacturers, based in Taiwan - Ukranews",
+      "summary": "AMCU approves acquisition of Ivano-Frankivskcement by one of world\u2019s largest cement manufacturers, based in Taiwan Ukranews",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1l5OEl6RVB2RE1HeUVEamdFVkt6MFhJUHhOaEtKTUpzZzR6dmE3cmpNdmJTZU14NlpkRXpRZ25fUFNvZkRLMGZuQjFudGFveEJzLUJuYVJmTU5udG5lQWZMcXZhTHl6UW9zVDhvREQyTVEwWV9YcVJRc0Q4UU15aW16eG9Ibk1XU1hVUjVZZ25icFNzY2hSOVpEblpoRHVESFJkcnQ1TU5JRDU5eWJGWktubnA3SWlScFhhSTJMWkx1YklLZkJ3RUQwcUdib1Iw0gHWAUFVX3lxTE9EaU9WRmRTWjNzMmZEX3lFZ3l1Q01fNnJCaVhiWkE3UFFrVEZRbmE5c2hWb0NwUGJ6MkY5b1JwNkVWd1pzY0tJMVpvVW5aN3RtRFlFdTg1cXd1eXAyYzJQWWljYTdhdlVxcWplRnZrSG8tOEZOU0toSWhJR3Rmc3MtYmd3R19nM0R0bi1fZnBrd1dWSHFfa2NmQ3ozRk5jTllZVk9fNFJKZ2hVSWxma3lNZTlVUGRpTWF5eDRHTlk4UjRuNGdKRTVkc0JzTDdRdnhnNFVwZnc?oc=5",
+      "source": "Ukranews",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T15:18:43"
+    },
+    {
+      "title": "West China Cement completes R2.5B takeover of South Africa's AfriSam - Dealroom",
+      "summary": "West China Cement completes R2.5B takeover of South Africa's AfriSam Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHh2MkNURElPU3lGYnhmYlNYRWh2OEU1ZnJHdjI3TE02T0VMVFEweU01LVZjOUh6RTVpcEpvX3RiZERzZksxa3RMSGtQRHZTRW1QWEdGVXZLcldRbnd2WmtWcGsxUlA2RXBDV0pJeG9rTU8yWlN3VWE4SkoxV3BiaHRNb2U5TjdMY1RMQVNUYlhPOTNxbHdqYmZvSjVjTlh4QV9kUg?oc=5",
+      "source": "Dealroom",
+      "category": "Cement Industry",
+      "keywords": "Takeover",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T09:58:41"
+    },
+    {
+      "title": "Zalando SE (ZAL) Reports Managerial Insider Acquisition - TradingView",
+      "summary": "Zalando SE (ZAL) Reports Managerial Insider Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSi1iajJXOXl5Q0MxazdwRzRHbkV3WW5nQVJTczM5U0pFeDdsMjNjNVNDZ3ozSUt1TVRWSUtYaU9mcU51NkttVi1RMXVpN2UzZmVNd2JJbVltaWJNWjhEajlpRkN5cU1udDBpQVZnVUxXNnZMVWxHTzVkbmlQVjcwOFFfdkF1cjl3WHg1Z2RnYUppUjVobWlKUzBmSUpSMURTU1ZXX2RiQmJ4a0FWbXZTdUxHNDZwQQ?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T09:30:40"
+    },
+    {
+      "title": "Zalando SE (ZAL) Reports Manager Acquisition Transaction - TradingView",
+      "summary": "Zalando SE (ZAL) Reports Manager Acquisition Transaction TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEt0SHRHQ09OVHJfMTlMNVdGX2MyUmRISklRZkducVFnSXdEbHVjbWFpWmxMZE16aldXMzhOdWczMi1YdkVWZlZ5dTB4N1BERDBnRFpkQjRBZEJ3Z2o2MG44ZmJSVE9wMDF2ZDFyTFJmYVdkTm1JNmFzMkw3NFVFNDlhX2dQNHM5UmV0Zm9uM0NmbW5RZG1WQmZQbkNaLVRCajBsN0tEdDRRNG81UjBsVHotYi1Tdjg?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired, Transaction",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T09:30:34"
+    },
+    {
+      "title": "Zalando SE (ZAL) Reports Acquisition Disclosure - TradingView",
+      "summary": "Zalando SE (ZAL) Reports Acquisition Disclosure TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGljdXJPMC16TkdYSXlyN2YtdGhrME9VRDUySWx6Y19TMVBYc3h3bDhqWXFZbmtsLUt5T1NfRy1lZThUR1B2ODBEcFQxaE12MnJhSzdBX0xSakg3ZFBKT1plVkY1NGwydW9hNHEwOFFHcTE0d2pKeUlUV0YxN0RXb042NllIVF83RTJfSWJrUUtlOXZyQTNQTnBaZlhhU3oweEc5OXZOeHNDOGs?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T09:30:28"
+    },
+    {
+      "title": "FORTEC Elektronik Aktiengesellschaft (FEV) Reports Manager Acquisition - TradingView",
+      "summary": "FORTEC Elektronik Aktiengesellschaft (FEV) Reports Manager Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcGFTeHVyQ1AtSWd4X1FzQi1qZklfajFseThFa3N0bUhBU1d3UUtKZHVwRXlldVlYektfRTBkMEVJMWppX0lNRU5xQW1ERkotQUxtY3RrWGVaWTZPbmtyVXc0Z1pyRFJ0SG85enpvZTA3X01GbkxTZ296V2hScmpsVjRjcDJJeFNOV2Q2YXVmQ1I0UWo0Z0xCSjRSYnNQcXl1UXVxNnc2YUJGTndocm9EQngyeG9ObkI3b0pFendOWDZ1S1d1YnRBbjdR?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T07:45:00"
+    },
+    {
+      "title": "Taiwan\u2019s TCC Wins Approval for \u20ac750M Ukrainian Cement Acquisition. - Ukraine Business News",
+      "summary": "Taiwan\u2019s TCC Wins Approval for \u20ac750M Ukrainian Cement Acquisition. Ukraine Business News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnVNTTdsRlRSOHMtOXNtVVJSYTIwekRNRHpnZ1RLZzY5c1Y3YVg1YlZ5SWktSnctazZhZDNJcnR6MXBrcEgtYmY5NU1KXzBDWGJVVEFuT2swRnV1Q2FIX1RucE02RWRNYkpRRHV2Sm9JdDFzTGNRWlYwMHFkNkdUT01qOXppZ1U3ZUHSAZIBQVVfeXFMTV9oRm5fQUlsck5WUVAzUG1hMTl1NFNLRDhTWHlWUzlkZDdQNHZsVDZtNmQxX3p2QWlmcmxobFR5S3R3WnU2M0x3ZXA3SnVfd3ZHTzBSVjJYVDJxZmlMdUpaUU04NzhUSFRpODdGZWxaLXRYY1doSGhuTGFjQTFOcTZHeUxUU1U2ekJIaDhhNmZ1bnc?oc=5",
+      "source": "Ukraine Business News",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 03, 2026",
+      "dateISO": "2026-12-03T23:13:00"
+    },
+    {
+      "title": "A Taiwanese holding company is preparing to acquire Ivano-Frankivskcement - UA.NEWS",
+      "summary": "A Taiwanese holding company is preparing to acquire Ivano-Frankivskcement UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHVHZjJZdTVvT0xhc05KdUdOb05KSXFqeVV1Ujk4S1dNdVJXV1FsS24wODk1X2JwMW52SXR2cTFnNUNNR3kyZ3p5M1NEdEd1RlgxNi1QSTFZQWR1RV8yV3poWU12NnJQMVVTX1FTNFZTc3VPNmtxUzMwWUJnb19pZkVSOTRoWXFUMXJOcTFMSGpQTUk?oc=5",
+      "source": "UA.NEWS",
+      "category": "Cement Industry",
+      "keywords": "Acquired, To Acquire",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 03, 2026",
+      "dateISO": "2026-12-03T20:02:09"
+    },
     {
       "title": "Key facts: SPCX Revenue Rises 161%; Merger and 800 MHz Deal Pending - TradingView",
       "summary": "Key facts: SPCX Revenue Rises 161%; Merger and 800 MHz Deal Pending TradingView",
@@ -43,6 +160,19 @@
       "value": "",
       "date": "Dec 03, 2026",
       "dateISO": "2026-12-03T01:18:58"
+    },
+    {
+      "title": "Gulshankumar Chopra acquires 49.82% stake in Niraj Cement Structurals - scanx.trade",
+      "summary": "Gulshankumar Chopra acquires 49.82% stake in Niraj Cement Structurals scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUpwQk1kczNNTzFBZlRNTVE0VkVELU1OR0hhejdDelMtZENkNk44NUZxM0Q4Uk54bFVUc2w1VE5NQTZrZ19HdVVZOHdKSnl4Vk1pWnJkMUNKeUlXeTRkMEdzeXprTnF1YjBlbjhQOFg0bG00b3V4SEZ3bTRwS21PZnozRGN3NDN3eE1ZZTZsb3RiVkNtM0N6WFhHcUlUSDJPMnVkaGpJSXJKa2pkakd6clJRY2xUeDJvWGFnUGVXaw?oc=5",
+      "source": "scanx.trade",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 02, 2026",
+      "dateISO": "2026-12-02T18:33:05"
     },
     {
       "title": "CCI clears ITC Infotech's acquisition of Happiest Minds, merger plan - Business Standard",
@@ -84,6 +214,19 @@
       "dateISO": "2026-12-02T09:09:36"
     },
     {
+      "title": "Shalimar Paints Raises Rs. 4 bn via QIP Ahead of Proposed Merger - Construction World",
+      "summary": "Shalimar Paints Raises Rs. 4 bn via QIP Ahead of Proposed Merger Construction World",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMGVOcTI0VWJTSXJlMjNST2swcXZ2ZWdqbF84WXE2eDYyXzc5dkFWNUhmLUMtSmZVRkNGZUt3T3huR21sNnNDTmhJRjE2MWRUQ0JFdDBzUHZLY21NSW50dzRuTmd3cnRIRGQ5SkxGUHVrX2FWdVJzN0NiZzc2bzdzZkJxdjJNVzQ1aEItNTlyaUhvVzdLVVdkeVN1RjRIb0dOeXJSN3VVelNkTWtwcWlHbDJHZHMwSU5lYjltbUNaNXN6cS1kWGc?oc=5",
+      "source": "Construction World",
+      "category": "Ready-Mix Industry",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 02, 2026",
+      "dateISO": "2026-12-02T06:38:15"
+    },
+    {
       "title": "Sumitomo Osaka Cement Reports Treasury Share Purchases - The Globe and Mail",
       "summary": "Sumitomo Osaka Cement Reports Treasury Share Purchases The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTRkYk50VUM4RDBrY0JETE50cmdCUUFZRG9ZUy1rTUFfdlNnbjhNdXRiVDJSeDZjUkxYeWUwR01XVjAyVFFlaWpFRkV1Y05MZWV0LWk4cE1FRGlGdU1HaGdBbnp4MWVMNDZ4am05cm5yeEdVOVZXQWNvWDRaLWVhM1F3SmJ4Z0JHemV5SmR6WEVxb243VzRkSHhOQXgzcVZnZWY1SEthYkJtQmZucEoweVYwVmxUN0UydWFiZDhIalI2VlVaSnlzWmI2VHg1Wk5p?oc=5",
@@ -95,6 +238,19 @@
       "value": "",
       "date": "Dec 02, 2026",
       "dateISO": "2026-12-02T06:00:15"
+    },
+    {
+      "title": "Holcim Australia acquires Burdett\u2019s - Trailer Magazine",
+      "summary": "Holcim Australia acquires Burdett\u2019s Trailer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41dTlhcFZFNkFKT2tMTUZkZkl0MWFWT09rbXhmemFCNmd2MjVXbDFwRGctY3hGN1BwTHZmakNqNUdVUGVXQi1KaXRzRGxCZkNUZy15MnZjTjZ5V0hsS2JOLTF2T2lvbEt2dGUxUm1ENGNxZ3M?oc=5",
+      "source": "Trailer Magazine",
+      "category": "Holcim",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 02, 2026",
+      "dateISO": "2026-12-02T03:00:17"
     },
     {
       "title": "Cemex S.A.B. de C.V. Sponsored ADR (CX) executive Menendez sold 198,790 shares for $2M at $10.06 - Quantisnow",
@@ -173,6 +329,19 @@
       "value": "",
       "date": "Dec 01, 2026",
       "dateISO": "2026-12-01T17:11:34"
+    },
+    {
+      "title": "Can CRH Strengthen Australian Aggregates Business With Karreman Deal? - TradingView",
+      "summary": "Can CRH Strengthen Australian Aggregates Business With Karreman Deal? TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaHpzdTdNVXc1aFk2TjB5LUREc1dzcm4yREFRaXZJazZieUVoUWtrUEZhLXFWSUtWek43cTlHNUVkRnlOYVc2RFlCZFRPTmRnRWYwSkdsWWd6X3BEUlhaT0ZzM1dINUZuWDFQWjVUdVA4MllNeTM2dFJsQnhTSW1SVFNFZmpacDNTYkRRcmkwNU54cU5ZUGZya1NzSFc4SU5QN3M0TlRDWDBSc3BXTkoxb3ZFalFjamNqaXhzYTU4NlVMZw?oc=5",
+      "source": "TradingView",
+      "category": "Aggregates Industry",
+      "keywords": "",
+      "sector": "Aggregates",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 01, 2026",
+      "dateISO": "2026-12-01T16:42:00"
     },
     {
       "title": "Jaiprakash Associates Scrip Up 6% As CCI Approves Merger With UltraTech - NDTV Profit",
@@ -290,6 +459,19 @@
       "value": "",
       "date": "Dec 01, 2026",
       "dateISO": "2026-12-01T07:24:54"
+    },
+    {
+      "title": "The Ramco Cements (NSE:RAMCOCEM): Has NCLT Approved the Ramco Windfarms Merger? - Kalkine India",
+      "summary": "The Ramco Cements (NSE:RAMCOCEM): Has NCLT Approved the Ramco Windfarms Merger? Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeU5zdHc2T3pyVGlXSFZNS09lQmlPWmwtMkRoN1llZG5qc0hQOVQzc3Q1Zi1xRldTc3MtXzYyR2txbzRJVk93NEw2N3EtZFlmU3gySzgteEczZkZ5c2M4enhlUC1UaE9iWW1jYkZkNkg0em5DazI2Y3k0Slp6SGdMTWU1YXJScVVqUl9kVENGb3QwTGF4OHk5ajZfZmxNR08wYnBfOTJ4ZVo4YS1yWk9zZVlTLThMLUFBZTlyQ1lGcw?oc=5",
+      "source": "Kalkine India",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 01, 2026",
+      "dateISO": "2026-12-01T07:13:00"
     },
     {
       "title": "The Ramco Cements Limited Gets NCLT Wind Merger Approval - Multibagg AI",
@@ -446,6 +628,19 @@
       "value": "",
       "date": "Nov 30, 2026",
       "dateISO": "2026-11-30T16:06:00"
+    },
+    {
+      "title": "DoubleVerify Terminates Credit Agreement After Merger Close - TradingView",
+      "summary": "DoubleVerify Terminates Credit Agreement After Merger Close TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUZSZzB1MUdKVUdMVmJIV2xkUldCRVNicm1Obk5DNmRJd2pQTTNTWGJtd0dwYzk2X3lWSW92OEhBa3ZfVVNWOC1CenRkU180dHVBZXgtZWZwVzhZVjNiQ2V0dnhvOXZQalFxajBmSkwzR2ItTVJJSTBwc3NraXlXR2lXYk1vUHFidTJNeG1pUUFPMmJmdnhDZlpJSV91MkxDTkVPSVJ5NzZWMUdzcVFFazJHaERuUmR4amQ0bGNR?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 30, 2026",
+      "dateISO": "2026-11-30T14:33:01"
     },
     {
       "title": "CRH to Acquire Karreman Quarries, Expanding Aggregates Business in Australia - citybiz",
@@ -617,6 +812,19 @@
       "dateISO": "2026-11-30T05:00:00"
     },
     {
+      "title": "Weekly Recap: 2030 targets reaffirmed and Del Rey Minerals acquisition - TradingView",
+      "summary": "Weekly Recap: 2030 targets reaffirmed and Del Rey Minerals acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLU1iNkwtNUZPdGk5X211U1Jud1JVeXNaeEs2c09mdVNlbWxhVnFsV2FWLTQwY1V5U1Btd0VvdDZ0WU5hNnVCYjhhMFZhRmY4bXkwYU9MQ0xXV210ZlptN2lFUnNKYlVjQmgxcWhYVGhCbUNHcUlNU3NQZEg3SWRuTDJJRHh3TW9GQlFDbUVfWnNnUzRGR2RBN2FaR1ZnbUQ2QW81ZjE3QVR6dDV6YlhjTXozallfX2pIU0V2VGd4Tm9oaGZYZkFad19qRQ?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 30, 2026",
+      "dateISO": "2026-11-30T05:00:00"
+    },
+    {
       "title": "119,700 Shares in Eagle Materials Inc $EXP Purchased by Highlander Partners L.P. - MarketBeat",
       "summary": "119,700 Shares in Eagle Materials Inc $EXP Purchased by Highlander Partners L.P. MarketBeat",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUy1ZM21USGZ5OFU3a0VrdjA2WXZlTUN4anpmeTUyY2hTSnFCUTY3bFR4OXdWOUxCcjQ0eFBBTGhGUk0zUk4wSDJKazBpSkhsQzR3cUdaR0JLZTVNX0xjVVhjZHA5TENoSVZqc0NHQzFjTTBDYWxWQVV2OHhQMWktbXdwcEo1RU1mNXN6M25JSkU2VW5hTXJpTjFHU0tiZFFpQ045enZUTGtHMGltR0Vra3ptRUpzSmNmQkRWNFExakNBbUJ0UGkzUGExRmNHckt6dGlr?oc=5",
@@ -693,6 +901,19 @@
       "value": "",
       "date": "Nov 26, 2026",
       "dateISO": "2026-11-26T11:03:28"
+    },
+    {
+      "title": "\ud83d\ude80 Shalimar Paints\u2013Infra.Market: A \u20b919,839 Cr Business Set to Enter the Listed Market Through a Reverse Merger - LinkedIn",
+      "summary": "\ud83d\ude80 Shalimar Paints\u2013Infra.Market: A \u20b919,839 Cr Business Set to Enter the Listed Market Through a Reverse Merger LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd05pRlhjMVZvV3JsUW1fM1JPMWhaanlmSnVEMWd4WUxkZ1diakZMRm5uUlYzMHlsNXdRdTVWWlFGb3l3ZHBwYmpVZlJMR29KVjF5dVZJSjRfa1QwOVNLS2s5Y21WOXgyUW1XQXFxSEY5M0tFbVd6SWVjQURYTWpWZGZ4LWdxNXNpdzJJcFNSNjVQM1B4TFE?oc=5",
+      "source": "LinkedIn",
+      "category": "Ready-Mix Industry",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 26, 2026",
+      "dateISO": "2026-11-26T09:15:51"
     },
     {
       "title": "Why Chinese Companies Are Scrambling to Acquire the Brazilian Cement Maker That Posted an $80 Million Half-Year Loss - 36Kr",
@@ -810,6 +1031,19 @@
       "value": "",
       "date": "Nov 24, 2026",
       "dateISO": "2026-11-24T08:22:12"
+    },
+    {
+      "title": "Key facts: Q1 gains; CyberArk deal; Applied Compute acquisition planned - TradingView",
+      "summary": "Key facts: Q1 gains; CyberArk deal; Applied Compute acquisition planned TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGQwVUY5VFVHbVh2ZVVkaEhEcWVsTlIxN3lNS0g5WnFyTnN3TE8yTnExZXVxMnU5WGp0MUtLV0RST3lyWDJJRElxX25MQ1lpaGtmUy1zeXpuTFQ2aDUyUHBSOWRjNHNwOGhUTUQwMFFtaVU3ak41RXNXRW82YThycDlKT1pwV2VYcHRkOGhLVjlHQ0RMc3VZTWI0eDZHWnBIemZRZE5xajJRbG5aNG5VQ0pGRVlwMS1TbDNhYVVMS3BBSW9tZXk4VWx3?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 24, 2026",
+      "dateISO": "2026-11-24T08:00:00"
     },
     {
       "title": "Meyar signs non-binding MoU with Najran Cement to study acquisition of Meyar Alassasat - \u0627\u0631\u0642\u0627\u0645 : \u0627\u062e\u0628\u0627\u0631 \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0633\u0648\u0642 \u0627\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0633\u0639\u0648\u062f\u064a - \u062a\u0627\u0633\u064a",
@@ -1098,6 +1332,19 @@
       "dateISO": "2026-11-20T08:00:00"
     },
     {
+      "title": "SIM Acquisition I Chairman Anthony Hayes Resigns as Director - TradingView",
+      "summary": "SIM Acquisition I Chairman Anthony Hayes Resigns as Director TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHBJZE45cTJQbjdxN2pXd2N3UXRxYWlDS3NKd2lyUVo4cTFBZFMyamdXUWkwTVpSdy01dExSem1fdllNTGs1THVKVW53a3ROLXhDeVJxQ3RURlp5THROMFZYVC1NSzk1WGR4R2gzOHByTnRlNzFYUUxXWmFzVDNzaTNUMU5KdjdKOWc2ZFpZN1NGUzg5RDVxeFZSLVJrcGc3ME0yblVQeUo1dVQ0NkdoMm9PQjdrV243MjVhRHBFWQ?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 20, 2026",
+      "dateISO": "2026-11-20T08:00:00"
+    },
+    {
       "title": "SC sets aside land acquisition for Dalmia Cement mining in Odisha\u2019s Sundaragada - OdishaPlus",
       "summary": "SC sets aside land acquisition for Dalmia Cement mining in Odisha\u2019s Sundaragada OdishaPlus",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkJWdnR0MnhmTWxGOGlrdTRSQ3E4R0x3ejkyU0drWUJQWWQxR1BaaUhSa3JTNjkzVXZ6bXFheWk3QkYwZG1aUzNVRGxuYkVOTmFOd3dxdGNOM3p2clJiVm1uaDFyUi1EQS1zZzN5WWdpY2ptelNmMEtBWTFyWjlGUGpybw?oc=5",
@@ -1233,6 +1480,19 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUG5QVWs1eVB1U3EtdzdNb2kxWkhva0ZIWTJaVW5DaWhIV082bWZRang5dERHakdNZGRIbHZuVXp0Sl92b3VfRndHWHZjRk1MaGpPZFJQUFBBTWp6b0VoSG54aG5iOTc1MTkzbTVxeHNxM1NCeFVkTmp0LXdFRzJCUllkVUtKUmtibFExQUNWVUNyMVlqLUMybWNHNUZWVUxzWE13eTRBR3pWZHc4RnI0am52UXFGd0pMaVlTelV0Y19JZ0I4UTFyaU1xbGczb21QcHRteU1tSFJFOFJRZEl4ZWRpemzSAesBQVVfeXFMTlJMVE9nOTNRbHRUNzdtcS00Z01RZ0JsbUdxNHA1d1h5RXd0QnlTUG9lSW1IMktneG9IS0Fsb1l2MlBhNVdGZm95clhEZGFLOHRVeEx1SG9XYTBROVhoZ29MUk1pQWNka2RvMkd1UUxKTEMwZWJDTEx0SmxQMlNrdHJOZkdsazFacXFEYTJHd3Q1Wjc0OWxxMG5mLTczZkNSZzBiUHcwT1VMSlh5amFlNldTUXZuQW9jeG13SnhFWUphOVBtMkpwR1JTNVJqYTRpOTNKenpmaXJ6NkFrZG5LeWNIeFY1ZHpfM2EyMA?oc=5",
       "source": "The Hindu",
       "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 19, 2026",
+      "dateISO": "2026-11-19T08:00:00"
+    },
+    {
+      "title": "Pyramid AG (M3B0) Reports Manager Acquisition - TradingView",
+      "summary": "Pyramid AG (M3B0) Reports Manager Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkM1dWhiRGVIWW5PdlZuSnZuU0ZHaW1yWVNMOVQ4RFczYXJFRUdiejNoSlhzNmNSeVFnblJKTFkwY0VmT2VwR2taMW81dVFvNG5QY3ZBUTQxckxPYkFtV3M5cDBBa29majNWNE05c2ZueWlid2ZDRXQ3TVpjZjRrTm9qRnF4elpfM3JzZFhsYjVOUFlIVjJ1S1oyei1vaVZCNjFIWGVtano?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
       "keywords": "Acquired",
       "sector": "General",
       "dealType": "Acquisition",
@@ -1431,6 +1691,19 @@
       "keywords": "Acquired",
       "sector": "General",
       "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 17, 2026",
+      "dateISO": "2026-11-17T08:00:00"
+    },
+    {
+      "title": "Axalta Details AkzoNobel Notes Offering and Merger Pro Forma Financials - TradingView",
+      "summary": "Axalta Details AkzoNobel Notes Offering and Merger Pro Forma Financials TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkp3VTE5WDJwSFdub2xaY2VmOHJZVmU5M0JaclhxSV90dlBPeXU2WXg0b0tlZFgzdnhwQWxMTm11Yl8xeUZlQUxFY2hjQmRmM01IMjE2WlBJVFg3UXlkR2U5ZXFqOEh6OE13MGw4dXhRZm5kQm9NdzUyU3prNmdnTlFpRWZfSE5fcTR2OXdTWDRNVDB1LWttQ3dZdThvdFE0WEh4WlB3N2tvNGxCeXVzSTczRDdFTDV0bnliSmxsNDVxM2doXzJmckwwRkhWUQ?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
       "value": "",
       "date": "Nov 17, 2026",
       "dateISO": "2026-11-17T08:00:00"
@@ -1644,6 +1917,19 @@
       "dateISO": "2026-11-16T08:00:00"
     },
     {
+      "title": "Infineon Technologies AG (IFX) Acquired 2.4M Shares in First Buyback Week - TradingView",
+      "summary": "Infineon Technologies AG (IFX) Acquired 2.4M Shares in First Buyback Week TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemt2U2hhQkNlSXl5WTlpR2JUWXVOWkV3MU1oSG44V2JHY0toZTMxSXVOcmZMSHRxUC1nUUV0S2FGdks1RzF4Nm5GbG9DUVBhcFV1VWRBc2c3OVo2c21DbmYtXzQxTlNJQm4yYXlGc3VKbjJVT29JOUJWT0p5aVdlaUVhUTB1YWptb2V3Q3NQMUlzTVNIVGo0SGV2UXFhZGsxcjE1VnJRZU9UZ0pNOWR1X1FHRDE2SUxuaXAtYlhudDF5TVQ1Zkdvc01Ga1RPdw?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 16, 2026",
+      "dateISO": "2026-11-16T08:00:00"
+    },
+    {
       "title": "CRH stock: Oregon quarry deal broadens Pacific Northwest footprint - ad-hoc-news.de",
       "summary": "CRH stock: Oregon quarry deal broadens Pacific Northwest footprint ad-hoc-news.de",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVB6UU14c29fXy1wNWs5TXptaU1IVTF6V2stYWFTN0ZCWGp3UzNtajZNeGxaNFBPVklDN2QtV2NDLXl0ZmJYSFNqUHllSXdvOXFnOUYwSFI3Z0ZPRkJ3cHZmbGRPN05ZYUZQdjRIR3RhRlE5bVpkYUloa1o3eEVvQmxHSmdwM3FaQ1M1Qm5sdXRTLTBMMHRUZmhDaE9hVUFkVGx0cEhDTEpMVE1xb0dzWlZjaXY1NnpHQUpiN19zSTh5clMzSVFJ?oc=5",
@@ -1655,6 +1941,19 @@
       "value": "",
       "date": "Nov 14, 2026",
       "dateISO": "2026-11-14T10:24:40"
+    },
+    {
+      "title": "Key facts: SPCX-Tesla Merger Talks; Revenue Hits $14.6B; Starship Orbits - TradingView",
+      "summary": "Key facts: SPCX-Tesla Merger Talks; Revenue Hits $14.6B; Starship Orbits TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODI2OGJ4QmRiMlFWTDJSSVo3aVEzSGs5QVF5S0xFa2Y5OGxGbHFCM2Zfb1pUN19LSGZXUjhPSUxTN1ZMSHMzTHNxbHRDdlF3VFdNVW9oWmNqOGNWZzA2VFU5Mmg1QXp2NkxZa0ZhQTlVNEJzb2ZlbXFYaTdUOFpfU2hTZjRmTVRlSUpEVG9IeF95djJqVXJabXU2WDJKQVh1MmZidzZjM0lWUG9PUzU1Ti1LZ3BFbXRtaUw3dW9ITjRSOEJjLXhuVUNn?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "$14.60B",
+      "date": "Nov 14, 2026",
+      "dateISO": "2026-11-14T08:00:00"
     },
     {
       "title": "Ambuja Cements Near Adani's Acquisition Price: Is the Stock Worth a Look? - Trade Brains",
@@ -1930,6 +2229,19 @@
       "dateISO": "2026-11-12T08:00:00"
     },
     {
+      "title": "GoPro Extends Merger Deadline With Action Acquisition to March 2027 - TradingView",
+      "summary": "GoPro Extends Merger Deadline With Action Acquisition to March 2027 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNmpESlNhN205SzdiS3NHVkxQMHZ4aGRlNUxEQkVtbDY0OE8wNjlBRWlNNDR5SkZKZ1ctckhpUXlCUVBQZzAxdjAyVTVqOHNueThoZE9VQlZadFdtVjhRNE14SktHZEFJWXpFS1AweWFjZGV4ZVE4VEtBaXR0cEdHcjk3WlhLYXRiVW9yMFJTcWVZQ3hxcWpxeWZTbGd1Zy1NTWMxWVN6RFV1ZVo3TnJab3hUeHNkZDVhdlktZ2ZfMTF5ZjhPbWp0YQ?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired, Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 12, 2026",
+      "dateISO": "2026-11-12T08:00:00"
+    },
+    {
       "title": "Thatta Cement, Fauji Foundation formalise deal on restructuring of PC Hotels owner - Profit by Pakistan Today",
       "summary": "Thatta Cement, Fauji Foundation formalise deal on restructuring of PC Hotels owner Profit by Pakistan Today",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVFEWkFOWXJlWGJzMnJWWGpocjZ0WnVMWlItakpWaWFCY0ZodDJZR0stdzBIZUZGTExSNE04WmU3OWZhSHVuc1NqNWhFdnpfeVNVUm80UUZWRWd6QTFMM09NT182eFdRU1lvYThhODdsZXJzYUJObDQzaHAwSmFxRDA1WVB3RWxZbFY5eDZnTHNZT0xRVW5lbFNKTU5LYmNqRExnbC1GRFY3Ny1GRG1OaEowLUI3SXdOcmd1ZGpSdWNxa3lIQnJJ?oc=5",
@@ -2099,6 +2411,32 @@
       "dateISO": "2026-11-10T08:00:00"
     },
     {
+      "title": "Curaleaf Secures Required Clearances for Proposed Aurora Cannabis Acquisition - TradingView",
+      "summary": "Curaleaf Secures Required Clearances for Proposed Aurora Cannabis Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYlB0QkNFNXRNdHpGQloxc3MyT3J0bWdsa3J4SFlyTldUOTY4U1JLcHdOX0w4QmFqWFZoQ3ZoVG9aQ1pxcE5WZURTQ3AzMkRoamFvYTgwV2hKZHo1SlFEVThyTUZCN0JwS3Y4UGdza1k5NlB3cG1LS3ZKSC0zQms4TU55OHVreFFjTmRJdlVKemZ5N1cwUjZoS0FVT28yazc2TUtHM3NSdkYwT2syaG85RHlkUGJydWpXdzZMWUNHMUgyc3U1bTgwZjFuZFMwQXZWM1d3bnl3?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 10, 2026",
+      "dateISO": "2026-11-10T08:00:00"
+    },
+    {
+      "title": "AUMOVIO SE (AMV0) Reports Managerial Acquisition - TradingView",
+      "summary": "AUMOVIO SE (AMV0) Reports Managerial Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazFmbWY2V2QwVWdzZk5TVWpxZlpCaThOb25UWjBrZnBRaHlNRllVV25FLXJvNkdiMFRZT2o3LVc5MEEzVWdxMXJhWHRxN0FFSVJ5RTRMWXE1dFhsQ3ZYb2VFRDg4ZWJERmNYZWprc1RIOGtyYVBWYzItMVpyeHByNFlPeG1qX25sOHJNREktZXRzazRaOXFKSzRCeEpva2RVQkJYR3NBQW40S2Qz?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 10, 2026",
+      "dateISO": "2026-11-10T08:00:00"
+    },
+    {
       "title": "CRH Americas Materials Expands Aggregates Footprint in Pacific Northwest with Acquisition in Oregon - Yahoo Finance",
       "summary": "CRH Americas Materials Expands Aggregates Footprint in Pacific Northwest with Acquisition in Oregon Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEVscURGcWVwYWNzdS1xWXdMb1JVNFpWelhON0QzTzJkNmZ5TE83OUdiaHFDbG8yenpYdy0yY2dFcEZrUE9xNF82UTdEekktbnpQNlFSUDJyNkh6UFluM3FWVjNwMkw5eEU5enVsUTE5X1kzSmpwYnBEQkItaURTLWtKb2xlcXBsWWZtR2xzQVFBTzRPR3JiU1pKTzhhYWhMMzh6Tm13?oc=5",
@@ -2250,6 +2588,19 @@
       "keywords": "Acquired",
       "sector": "General",
       "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 08, 2026",
+      "dateISO": "2026-11-08T08:00:00"
+    },
+    {
+      "title": "Weekly Recap: Shares fall on deal concerns and H\u00f6ttges seeks merger backing - TradingView",
+      "summary": "Weekly Recap: Shares fall on deal concerns and H\u00f6ttges seeks merger backing TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb18ySC1ROXRIM2FnTTBMY3dlbGFLZnhUd0NWYU1hVC1SS3NhdlpPNUZGQW45SjBCYkozZE1ZQ0lxWF9veHJZWGdiNVlTQjU0eHBfSXNBdHV6aVFDWE5LdnlMd3o3TV9SQ3h2SGNXTkpzY2dsMkpUSDYxOTFvRVRnSG1KcHdVZXJiNmxxY0lCbElDS1dfeXNBOGluaEJzdUJVUTJwaFl5azZ2X0RiNnYwWWNSUFRha1NzblF4UUR0U083NlVlanJNZnFUUG5OejRMenc?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
       "value": "",
       "date": "Nov 08, 2026",
       "dateISO": "2026-11-08T08:00:00"
@@ -2450,19 +2801,6 @@
       "dateISO": "2026-11-05T15:11:31"
     },
     {
-      "title": "Holcim acquire Australia's Burdett Group - Agg-Net",
-      "summary": "Holcim acquire Australia's Burdett Group Agg-Net",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbkFrMURqNFNRazJha1kwV1hPZ1Exa1hiTFk1OHdTOXhuOE0za2xpSk9kSTFSNUJvY3FUeE5ybDhTVmdNMkxpcTBqaG4xVFlKQ1o1dVRPX3EwR0NGZU9KeHRWZXdOYmw0Y2I0OWp0MlduczhNdXFn?oc=5",
-      "source": "Agg-Net",
-      "category": "Aggregates Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 05, 2026",
-      "dateISO": "2026-11-05T14:42:23"
-    },
-    {
       "title": "Arvind SmartSpaces acquires 15% stake in GCC unit for \u20b915,000 - scanx.trade",
       "summary": "Arvind SmartSpaces acquires 15% stake in GCC unit for \u20b915,000 scanx.trade",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWZRLVUyZjh0Rm85TjNZZ0dUMXpaYjRVbnVKT1NmR3lGR3JWWjd4dHBDZzBtRUdSczVlR09XNWF6Q01OcWhZeldiSzJySTNOZ3BCLUNMLVk1OXRuSTBjVWFXdXN1bWFQNmxmUTRkX2xDUVlrdGZIY05xM0VhTDFXWXNydzQ2NXVyS0lPR21fdDBmVlRPVmxST0kyeUQ0U2FfUGZKSzN1V1pqSkt2Q3c?oc=5",
@@ -2535,6 +2873,19 @@
       "category": "Cement Industry",
       "keywords": "Acquired",
       "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 05, 2026",
+      "dateISO": "2026-11-05T08:00:00"
+    },
+    {
+      "title": "Command Alkon Acquires C60, Accelerating Analytics and AI Innovation - The Manila Times",
+      "summary": "Command Alkon Acquires C60, Accelerating Analytics and AI Innovation The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUd0ZTVFR0pZOF9wSWxySHBPb3lDY3pHWmhiWDcyY1huWTM3b3FybDVSNGZ3Wno5Y1VWYjNmU0ZFWXhQb3lGaUNXRnI5SmhBMFFMcEMzVk1yQy16UWtmMmdqV3BBdk1JRzFOREJ1aWduNGNQRDFtNzlhMzAyc3k2d0ZqZjctTG1oZ2RubFd3SURRbENFbHR5dDdjaU0taDdiVEs1T3VsS0o0Zm44UU5WVE1fVnRLYVgxMDBILXN0YWRUSzJvSGg4QXdPSmFfUEZ0TGNfWm9yNXnSAd4BQVVfeXFMT0diTm50SUtnV21HdnlxTXhEbHpRSVAtYm54ejNnMS1VeHJ6YzdOdng1Vm01VURIckR3ZnZBUGZPSkhnU2RHd0RRRC1zQy04aXBPaHgtX2RudTFvdXB0SXptdkxyNlBTaGl1cVpfRUM5RFV3YW01N1VSc2taSGlCRmpUZHc5NG5FWk9uY1A0NUQ5Wl9RcThBRjJTSkdxUjdqckJiMW0zTWFGUkR4WHpBempEWEJyTzlpeE1MNDBIRmZ2ZUJVWmJIc1VScTZZX1Zad0ZDM2JUajhHT3o1R3hn?oc=5",
+      "source": "The Manila Times",
+      "category": "Ready-Mix Industry",
+      "keywords": "Acquired",
+      "sector": "General",
       "dealType": "Acquisition",
       "value": "",
       "date": "Nov 05, 2026",
@@ -2630,175 +2981,6 @@
       "value": "",
       "date": "Nov 04, 2026",
       "dateISO": "2026-11-04T21:25:00"
-    },
-    {
-      "title": "L.B. Foster acquires Texas wastewater precast products manufacturer - Wastewater Digest",
-      "summary": "L.B. Foster acquires Texas wastewater precast products manufacturer Wastewater Digest",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUloxczFEQnhrVm14b2gwODN6d2pTdm9WcndOZ3lPMFlBM3hrUnFFXzFHNFNfZGlmRkJVdmNVRHVzM2NIZHVob0xZcWl3dHk2OS1qWk8yUVJ0LWJYdUxIS25NRnFsd3ZiT0N5ZzFHZ0VNeVBRWVR0UlowcWpsa1ZBMUNQdzNaelliWUgxN2hIWEMxX0g5bmh4Qm1tSjJ6QUlUT055WmtfaDlkNks1UFFmT1NwVmdjemJ2ckhMaDlZZlE?oc=5",
-      "source": "Wastewater Digest",
-      "category": "Precast Industry",
-      "keywords": "Acquired",
-      "sector": "Precast",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T20:05:58"
-    },
-    {
-      "title": "Command Alkon Acquires C60, Accelerating Analytics and AI Innovation - GlobeNewswire",
-      "summary": "Command Alkon Acquires C60, Accelerating Analytics and AI Innovation GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObHNoN0w3d1o0dGhmTERBNlp5bFhZQ0lfbm83WS1UaTQ2aWpVbUtjdXM2dkcxc3J4V0R4Si02TzJRc0hwLWdxYXdMZ3duNjhQQXhGX0ZaMm0xQVRtUDlRdEZzQkpyb09uOUZzbVQ5MWlQd0lDYjU0YzVJQkFQc2VjSTdaRXhsd25LSWlaNFdRUVc3MzdnaUtIY3RSV28zLUJLc2kyY1hyVDgxcmRGelFpcUpHd1VCSGd1OFNXR2pkek04ZWdBRE9OY1dSbms4Y2cyMWZjRDRn?oc=5",
-      "source": "GlobeNewswire",
-      "category": "Ready-Mix Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T16:00:00"
-    },
-    {
-      "title": "FSTR Expands Precast Concrete Business With Dulworth Acquisition - Yahoo Finance",
-      "summary": "FSTR Expands Precast Concrete Business With Dulworth Acquisition Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeloyZjU4ZWVZTG9SZWIybkR2cEF0bnhwQU1VS1ZVYWRObTJtV2lIQjFDTVh4Z1pvMWVvMGVodFBTU0RTOTBPaFNmVW1HdG51WXdaNmtJd2hmNDROWHl3aHo5RkdfeUdJVF90QlFQd2JRSFE5Tk1TeFlZcEIwQmNTRUROVkdiUVphcGpVSnR3THlfc01WUUhCWWJyM2dmVmFMUWJXdjhn?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Precast Industry",
-      "keywords": "Acquired",
-      "sector": "Precast",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T15:07:00"
-    },
-    {
-      "title": "Martin Marietta Q3 Earnings Beat on Acquisitions, Revenue Outlook Up - TradingView",
-      "summary": "Martin Marietta Q3 Earnings Beat on Acquisitions, Revenue Outlook Up TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE5RdnhJV3lWX0I3TDN2SXVhR3BDSUFxY1lRV0pLcVVmZ0I4Mm1xV3NZWDJGaHA4WEt3WWVEanQxb2tKOFNvSFR3RzFkNTRERHFqV0VLWnJIYzFXb3o2eEZNbzVUMUNQTjJITUxKWVJ6alFGcXhNR0Y0YVRtYk1xeGlLVTVFVS0xSmtTUGJhTzMwY0dFaGhZaVpDVlliUWkzR1RnOXpTWG8xd0dDSDc4NWlWR3V5bzNOQUpOSEFTdWs?oc=5",
-      "source": "TradingView",
-      "category": "Aggregates Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T15:02:00"
-    },
-    {
-      "title": "Martin Marietta Raises 2026 Outlook as Lhoist Deal Lifts Revenue, Offsetting EPS Miss - Benzinga",
-      "summary": "Martin Marietta Raises 2026 Outlook as Lhoist Deal Lifts Revenue, Offsetting EPS Miss Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2hCYWRzNklHXzJ2ZXJDRnlaeWZVRmFJcU5wVTBFeUJERFBLWDFmMVdZUHNSb01NWGdlZEhrODJ0bzdRRUZLLUN3NTFNazd6YkJvcEV6ZUIwem9WZG1QS0FkZ1c3ZzdTekpMQUxuRDROS0M3RWF4TW8xWXNSY3Z3dWpiRTVxTWxIRlgwbE02WGxjVnhNVFdDeXJIRjhoWENpZExjbm52TDFmSDhGZGV2SGpveV9LWS1nWElwM2tuTFFtN08xSm5WS3pFSHh4bzFxeEtWOHlqRm1PUQ?oc=5",
-      "source": "Benzinga",
-      "category": "Martin Marietta",
-      "keywords": "",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T14:54:12"
-    },
-    {
-      "title": "FSTR Q3 2026 deep dive: strong sales momentum and new acquisition drive upbeat outlook - The Globe and Mail",
-      "summary": "FSTR Q3 2026 deep dive: strong sales momentum and new acquisition drive upbeat outlook The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYURFTjlpcWVGd1M4Q281N0h6ZEhsRGh1T1JMdmt4R1pLNENnWGNUcEVSWFB4QkN3clFXZkdHbUM4XzJJS0ZxN0RFbllPWjlFY25xS0FEMmhNR0lEMUIxMXYyVnphaXppWktMSTZsOEc0aDEtUkZZY3F4Z05tMlBOUU9tTmZuMUZzeFUtZ2xXV1kxOTFsUDFNSDM4NFdXbnNwMVRvd3h1ei1hZlMyeGlGVjRoQ1BGV2RSUkYxLXVPMGtzMk1kQkxzNjctOUx1LUlYTGZqcHNXUWI5eXYzNDNGN0pBa2VweHY0RXExM3l2MWxyMFpmTndEcWd1cm9YUzA?oc=5",
-      "source": "The Globe and Mail",
-      "category": "Precast Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T08:00:00"
-    },
-    {
-      "title": "Titan America faces earnings test after acquisition integration By Investing.com - Investing.com Canada",
-      "summary": "Titan America faces earnings test after acquisition integration By Investing.com Investing.com Canada",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXVpSXB5N2ZVQzVHd0FuLTd0NEhxZjRJbE42aXQ0QndlYmkxYXhOZWJkNzI5LVVHdWpyWUV2OU1vRmxRQ01JZWVZQzU1NDdMeURjTmxRa3B5X054RV9qcnlFRU41WHBWM3ZwSXJ0anJReTVzWG9GRnVxdWppcTRHdXVOTERyOTRWSzMzVXJkbXE0RkY2NWszQU1ZbEljbkt6ZXJHRmowT3gyRWhvdHctT3BMajA3NUg2TW9HRjFsUmNBdw?oc=5",
-      "source": "Investing.com Canada",
-      "category": "Cement Industry",
-      "keywords": "Acquired, Investment",
-      "sector": "General",
-      "dealType": "Investment",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T08:00:00"
-    },
-    {
-      "title": "MLM Q3 2026 deep dive: acquisitions drive revenue growth as cost pressures weigh on margins - TradingView",
-      "summary": "MLM Q3 2026 deep dive: acquisitions drive revenue growth as cost pressures weigh on margins TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTWlpLXhkcEVjOEphckhhTEJaN0tQQ0NfTnU3V24zeFV1Yk1EcHlhaENFN2g2cHBFZGRKLUFra09nSmVmRzMwLUpQaUpRSEROTmc4eDZvX0tKNXdpbFpReHVKMWZ1bHZ2M1E1Zm40bmowZ0hVQk9uajZSanFTZkt6RXpUN0JwaGFBc2NuYkp2SkZzZG9WTzg3N3VITGhqWjRQbkdyYVR1X0E4MVVsYXAyNDhFUEVHRFVPck9ac2ExQWtSbjR3LUtoZlRWT0RrUTdVQWtQLWZRY0M4RFRVbFVkVGtzWEIwQQ?oc=5",
-      "source": "TradingView",
-      "category": "Martin Marietta",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T08:00:00"
-    },
-    {
-      "title": "CRH completes $8.5 billion acquisition of Arcosa to boost US aggregates - scanx.trade",
-      "summary": "CRH completes $8.5 billion acquisition of Arcosa to boost US aggregates scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUF9PZDZyUHgwUzFpbHNmM0hvREk3QndKUkI4UlJMdy13QW5SaG5GcXZQZEQzNDV6SUpZZl9lQjBJMG4ydjNLbzBvUjA4R2dJcTd5VXkzazZUellxcGx6TTJuczFNUVEwYzNBWGhoQ1RkOHBkSTN0LVZHdnJ0Zjl5dmI1VlRKZ2pTaHRBN0FfOF9FS195NTJ3eV9tNV81VHNJcklQYTAwbXRkX3h5Ny04MjZ5X1hVN0lxdWVqLUx3?oc=5",
-      "source": "scanx.trade",
-      "category": "Aggregates Industry",
-      "keywords": "Acquired",
-      "sector": "Aggregates",
-      "dealType": "Acquisition",
-      "value": "$8.50B",
-      "date": "Nov 04, 2026",
-      "dateISO": "2026-11-04T01:24:21"
-    },
-    {
-      "title": "Construction Partners, Inc. acquired Piedmont Paving, Inc. - www.marketscreener.com",
-      "summary": "Construction Partners, Inc. acquired Piedmont Paving, Inc. www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNck92a2VTVUFTaEZ0MC1ETlplNFhuQ2t2eEZsdEE0ZkJYS1I0UmNBR25rWW95d05GTVUwc0cxaFBLcGg1RHI3R2RiTm9nVWFTYjJwWDlEM1d3VEthTkVMcjVXTlpCMlNyUVJEWlNPODlidGFsaXBiLXk4aExyU2tWdVZ4ZUpkUXF3M1JPaHlzVEdqdjBmS1E5RXdDUjBvMmNPeDh2Q3RtdzRza0U?oc=5",
-      "source": "www.marketscreener.com",
-      "category": "Construction Partners",
-      "keywords": "Acquired",
-      "sector": "Paving",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 03, 2026",
-      "dateISO": "2026-11-03T23:00:00"
-    },
-    {
-      "title": "Martin Marietta Materials, Inc. acquired The Frazier Quarry Incorporated. - www.marketscreener.com",
-      "summary": "Martin Marietta Materials, Inc. acquired The Frazier Quarry Incorporated. www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3FwWmdYVWV4VG1CZEpzeWwtM0wzR3FEV1lCZFYxaklwMjhoR0syNkFxS1dKd0ZrWDNCd1Q1TzVkWlJXOVR1VEFtYkFhRWNmMS1oNFlhd0h2aTZrQVdKbl9GQ1JHMDBkMy12bnFobXdNVy0xZ1NSakR4cDNiVmMyTkVuU1BRU2ZfeGU5cEZCLTY3dFppeUc2RGdqY2ZBNElxTTVrLVNWdmdXT3ZvTjNOa1VnMnk3UHI5ck52TTRsbkE?oc=5",
-      "source": "www.marketscreener.com",
-      "category": "Martin Marietta",
-      "keywords": "Acquired",
-      "sector": "Aggregates",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 03, 2026",
-      "dateISO": "2026-11-03T23:00:00"
-    },
-    {
-      "title": "Pakistan's Cherat Cement to buy chemical maker Nimir in $86.8M cross-sector bet - Dealroom",
-      "summary": "Pakistan's Cherat Cement to buy chemical maker Nimir in $86.8M cross-sector bet Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG5FVGQ5bFFXcmRWRzE5TlFEOUx2Uk8zWU9IM2xQM1U1R1l6b0R5QmJLLVQxaFVpR0NmcTU0Tm1PTXJHbHVENzlCU1Q1NGNhTUU3MTA4QXN5OVQxTGVjaHd3Z0VHNHNoTE1DdVdRQ0FWYmxxU1pudEpoU1o1a05MVnIyZ1NIbnRxaGY4ZFRwSlVLWkQxWjE3dmtGem9YbFlaVlQzdHQ0UGtGUFZYZjNSTHFn?oc=5",
-      "source": "Dealroom",
-      "category": "Cement Industry",
-      "keywords": "",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "$87M",
-      "date": "Nov 03, 2026",
-      "dateISO": "2026-11-03T18:39:57"
-    },
-    {
-      "title": "Metromont Acquires PTAC Engineering to Expand Precast Design Capabilities - Construction Owners",
-      "summary": "Metromont Acquires PTAC Engineering to Expand Precast Design Capabilities Construction Owners",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWh0blZzbFVCMldNQm9za2FkX0MwVy00QWdVU3pKUE0wMXFUYzBPZC01TGZabjJUOUtOeTJaY2REeFFDblJVSXhZZFBaZjZlR3B4eDNVaFRfSlJwdEJfa3FKV1V6TzctRC1mdFhoajNoZElRQjUtSURuNzgxX2I2X0VsU2pULXhOMjFhVkp4QUZub1NxVG40SjR3QVdqbG9hSWluQi1OOTFIOW9UUDVnSHJJQk9rZE41NzUw?oc=5",
-      "source": "Construction Owners",
-      "category": "Precast Industry",
-      "keywords": "Acquired",
-      "sector": "Precast",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 03, 2026",
-      "dateISO": "2026-11-03T16:38:06"
     }
   ]
 }
