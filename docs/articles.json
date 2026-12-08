@@ -1,10 +1,153 @@
 {
-  "fetchedAt": "2026-12-08T02:45:18.381751",
-  "totalArticles": 240,
+  "fetchedAt": "2026-12-08T23:53:22.802579",
+  "totalArticles": 253,
   "newToday": 24,
-  "duplicatesRemoved": 10,
+  "duplicatesRemoved": 8,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "Construction Partners Acquires J.T. Russell - Briefs Finance",
+      "summary": "Construction Partners Acquires J.T. Russell Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVVxem5WMWpZdnFXVFZ4dnNOOV9BNS1iRnMwWm1tVkNac2JGcnpHM2J2SzgxWnE5TkJfaTgyY3JOVHRGYkVIZEhuczlSZE8yUGZDTmRfYmU0Yy1Dc01tU1lST2ZINm01TkFVM2kxbFpzYW8zXzhqeGlUMGlMcDI4cEgwQjhOMllrQzc0emR6LTdsUQ?oc=5",
+      "source": "Briefs Finance",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T23:40:00"
+    },
+    {
+      "title": "Construction Partners Acquires J.T. Russell & Sons, Adding Five North Carolina Asphalt Plants - Pulse 2.0",
+      "summary": "Construction Partners Acquires J.T. Russell & Sons, Adding Five North Carolina Asphalt Plants Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVVibGtSZWFPcDR0SWc2UXBWUWhPb0JRUUlFM1dtSWZ3aUxtRGdtZkxGb01IWmpuLTg5UHNEaVpUZUJLZHE1dnYwWjRrOEd6SDZMWWtKTGZVNjUzS1Q1WUhLUGwzcTJLME00dVp2X3E5bWpEM2V5ejBHTl9RUDhZMXptOWljclFqejNJbXRoMnhHYXFSTVhZQ3puUmNuYkxIREdiajlyNkdCa3UyeWc?oc=5",
+      "source": "Pulse 2.0",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired",
+      "sector": "Asphalt",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T21:14:05"
+    },
+    {
+      "title": "Quikrete acquires Delta Industries - Pit & Quarry",
+      "summary": "Quikrete acquires Delta Industries Pit & Quarry",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wLWc2N0hYWmstY1gyZFp5TjBxNFNTNUZqd0VwZnpRckpUdkpwX0ljRlBtSmRiTXBNQy1jM1R3d2pQZjNRSjZ2Z281RERuT01MemlXMk9fWlNpRGZmZ0MtTE5IcEtBNUxDLXI5Smk3dXZQdw?oc=5",
+      "source": "Pit & Quarry",
+      "category": "Pit & Quarry \u00b7 Aggregates",
+      "keywords": "Acquired",
+      "sector": "Aggregates",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T16:34:21"
+    },
+    {
+      "title": "Metso to acquire two slurry pump businesses - Pit & Quarry",
+      "summary": "Metso to acquire two slurry pump businesses Pit & Quarry",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZeExiUExsNHlQWE5iLTVpdlRWWElsVkJKMEZWX2ZfYzAweDU3YnJfbW9RbGg3TUtCTlRnUkNaT0FMS05Yc2dFNFUxNEczdi0yZ0owY1RfQnd5TGhtTHB0M0xLemhEOU1FSjY2czdQLXB4X0JhQWpGTEh0ci1Kdw?oc=5",
+      "source": "Pit & Quarry",
+      "category": "Pit & Quarry \u00b7 Aggregates",
+      "keywords": "Acquired, To Acquire",
+      "sector": "Aggregates",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T15:43:23"
+    },
+    {
+      "title": "West China Cement completes AfriSam takeover - CemNet.com",
+      "summary": "West China Cement completes AfriSam takeover CemNet.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQm9UTzBIdkR3Y2NvVFh6RFZlNlVBVmJVa0pnQzU3R2NlV3FmR3psTm93ZU00VTFqTzdBNHlmd1l2dEVGenVYZWhKb0FRYlU4UHhDVlJRY2FhSDVVNGZCem9FYVBmeTUzeFFZZnZZMmh6bWdaNWhnZ29GUThjd2JhZTdlekVJaUVTS0hkWjNjMVVVY05r?oc=5",
+      "source": "CemNet.com",
+      "category": "Cement Industry",
+      "keywords": "Takeover",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T14:57:40"
+    },
+    {
+      "title": "Construction Partners Adds Five Asphalt Plants with J.T. Russell Deal - Briefs Finance",
+      "summary": "Construction Partners Adds Five Asphalt Plants with J.T. Russell Deal Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFl2UE5uUlBEdkJWVGdEWERZZHJkaG9nRkxpbGZ2SFp3TllkclItNThrYnA1emhYcDVUREN1a1htVzk2dmZlWXB5UkVueVN1OFNRRi1lcWdjdzNuNWZYQ3RVZ3lVZnlpeHYwb0RCSHRaSjdCRTJtdkdSNm8zdWlnZUljM1phWWlWamJuVktZbVhQUQ?oc=5",
+      "source": "Briefs Finance",
+      "category": "Asphalt Industry",
+      "keywords": "",
+      "sector": "Asphalt",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T13:55:00"
+    },
+    {
+      "title": "Construction Partners' North Carolina Acquisition Expands Local Reach - TradingView",
+      "summary": "Construction Partners' North Carolina Acquisition Expands Local Reach TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVk3SEFNNjViSGJMamVRQ1N1dTgtUFg0ek9ZanhlQW9NcHprTzFlOUROTEhzRU9DZjU0bmpZN0NuX3NFZkJpRExTcmdkVDBXQ3R3YVBmS3duV1h1SEIxWWVLUVpCWWtuSWk4MTF2d2drRUM3SWI1VDRwTXhhS2RlZ1A4WFBoTzBLdy1ZLWxNTldfRGoxMkVoWTVtVThEa3dmdGljZ1pub091YjVGM1hWZ1NKQ2lKWFZzRnczbFR1UFdnUQ?oc=5",
+      "source": "TradingView",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T13:20:00"
+    },
+    {
+      "title": "TACA Completes Merger with Cement Council of Texas - IndexBox",
+      "summary": "TACA Completes Merger with Cement Council of Texas IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVZ0dG0xUnJCWkNDRFh5bVZIWDVzMmowYlFWckM3dkhqbF9CNWxjeGNpTmZQU2UzV2loVHVuYUZKVWo5ZC10NEJkaXpmejZQcVUzd2tkaDlMMGdYcXYwTzFCcUp3RTFlUjlhOFJOX1N3Q0oxMGhEdC1HRU9XTVlES0w4TXBBdXc?oc=5",
+      "source": "IndexBox",
+      "category": "Aggregates Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T11:50:53"
+    },
+    {
+      "title": "Ramco Cements merger effective from 1 April 2026 under NCLT - Multibagg AI",
+      "summary": "Ramco Cements merger effective from 1 April 2026 under NCLT Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUFYb2paVERzTjZyMktmRDU1ZnNHVUlZUndlbVdTMzB1RW0tRmZGUUxBRGFzdnRwMkhVYjdfbUdrQ1VLLWdUeDMxRVVOdm4wdDMtYVI1RTNJNU1ZQTVkRVRCTWVCRTZSWkF4SGJZMlZkeXJFdjFGOEVFQ0hDUU9NVE8tWWpwZFZ5WkpEYmZPOUQ5MC1Cb3RXLU9PY1VpdVFvS1prTG9SUHZ3ckE2NUMzcDJoMUlZLS1ndlhOdEp3?oc=5",
+      "source": "Multibagg AI",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T06:36:35"
+    },
+    {
+      "title": "CRH to acquire Queensland\u2019s Karreman Quarries - Prime Mover",
+      "summary": "CRH to acquire Queensland\u2019s Karreman Quarries Prime Mover",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVXRtMTNVWjJlWlBWYzMwbGlYb3VjN3g3MFlLRnFJZXlVUFVuQjN4OE1FTW9kemhZX2J6aEljUmtKTi1TNzdtT0tyY3hOWUlsa24tdEU5bnNqYS1TT1U1S0k3Z2JiRUJ5QkZ3LXp6ajBXMVM5c1Vic2VuWXNPdnM?oc=5",
+      "source": "Prime Mover",
+      "category": "Aggregates Industry",
+      "keywords": "Acquired, To Acquire",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T03:51:08"
+    },
+    {
+      "title": "Construction Partners, Inc. Completes North Carolina Acquisition Transaction - Nasdaq",
+      "summary": "Construction Partners, Inc. Completes North Carolina Acquisition Transaction Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbU9SakVlYnpabURKYUlDWENCdHBhNWtEZDRXRDR3ZktNdThIaFZjYmVRVWxfMWFWNVdURi1udUFUellZVVJsTUg1R29kTmJscUJYcFJscDFWWnoydFVCN3lKVVRUNDJ5SWJCNlZOSnA0X3NyaHR5OHllUFBBdUJRQWpBRDRfaW03eHNTVmNaSUNyQVV6NVc5dkZGMERIX21wb2ZRV2drN3FPZw?oc=5",
+      "source": "Nasdaq",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired, Transaction",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T01:18:00"
+    },
     {
       "title": "Holcim Polska acquires three aggregates sites - CemNet.com",
       "summary": "Holcim Polska acquires three aggregates sites CemNet.com",
@@ -58,17 +201,17 @@
       "dateISO": "2026-12-07T22:01:48"
     },
     {
-      "title": "Construction Partners Adds Five Asphalt Plants in J.T. Russell Deal - Securities.io",
-      "summary": "Construction Partners Adds Five Asphalt Plants in J.T. Russell Deal Securities.io",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcW1sVXAtXzh6WmdUWmpGeEMwbS1hYkc1WXRSbXE4cDhkb1ZaV2tyUWlBbTktVWFsbFdVWF81dXp0Y3R0TnYwT1JWZ2RZRDNJYmxDaDh0anFOcFdkeWxqMlVteTZNYWs3M0ZCTUNmdkh0NlBDVVBlMFIzejRteHNvWlRQSEJ5RnN5ajFUMnN0UnhpcWc5dUJNcg?oc=5",
-      "source": "Securities.io",
+      "title": "Construction Partners acquires J.T. Russell & Sons in North Carolina By Investing.com - Investing.com India",
+      "summary": "Construction Partners acquires J.T. Russell & Sons in North Carolina By Investing.com Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTgyX2pWYlJYVXJBNTd1bHlmWUMta1FoS2owcnJqYnJWZmRhbjFRQ2ZiU1Q4bWhDSlROdGlfMmdXZ3BwR0ZXRzRncVU3OHBTVUx0ZmVCRXMtSFM2aFlMcHRlMy1DS0ZXVnJ5Q2dPaDRqUmFiRzhuYzdVUG5rUWJTZlF1d25uTjhrSnJuV21wN1puYWNmMHVEcXZXSkJNWVR1V2pxc3BHaDdzeEtVSWpfWFVVUmlseVdfS0VLV250TnBsbFlu?oc=5",
+      "source": "Investing.com India",
       "category": "Asphalt Industry",
-      "keywords": "",
-      "sector": "Asphalt",
-      "dealType": "Acquisition",
+      "keywords": "Acquired, Investment",
+      "sector": "General",
+      "dealType": "Investment",
       "value": "",
       "date": "Dec 07, 2026",
-      "dateISO": "2026-12-07T21:45:07"
+      "dateISO": "2026-12-07T21:41:03"
     },
     {
       "title": "Construction Partners (ROAD) Acquires J.T. Russell, Adding Five Asphalt Plants - TradingView",
@@ -95,6 +238,19 @@
       "value": "",
       "date": "Dec 07, 2026",
       "dateISO": "2026-12-07T20:02:19"
+    },
+    {
+      "title": "TACA, Cement Council of Texas merger elevates membership value - Concrete Products",
+      "summary": "TACA, Cement Council of Texas merger elevates membership value Concrete Products",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUNWMFdrekExdW16Vndxdl90N0JMbUZ5V2tUaFpSWVhKbzNXWmhjWDdRcTJ4VWdjQ1NiUVNMazNRenZCTWd4aTBKTndaTXVyQXMxT0dIM0tBbVFEaWhRRGl4aGtDYlFnZWhldkF4M3h4SUlUaFplSVVSMDZ6VWswZU1xVHRYZEN5WGJhc2FOV0dVVTR0dzhrODJnakp5d1oyVHFlNTNjSmlJdjA2Wm5qLU1B?oc=5",
+      "source": "Concrete Products",
+      "category": "Aggregates Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T17:38:01"
     },
     {
       "title": "Texas Aggregates & Concrete Association Completes Merger With Cement Council of Texas - citybiz",
@@ -890,6 +1046,19 @@
       "dateISO": "2026-11-30T16:06:00"
     },
     {
+      "title": "CRH acquires Brisbane aggregates producer - Business Post",
+      "summary": "CRH acquires Brisbane aggregates producer Business Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLV9lS25sWDJiaFdpVFJaV0NTek5hUkJXazB3UWhkUUR1bU9RYUxJemZEZmNJLWFtLU1heFVZRHpGZXhRU19iajhmbEY3NGFfNElyRkF1YVVvQUsxS2ptbzc5UmYxUkUxbjF2WU1jakwwZ3owUXFreWtfMFV0bFZobHV4dk90cW8?oc=5",
+      "source": "Business Post",
+      "category": "Aggregates Industry",
+      "keywords": "Acquired",
+      "sector": "Aggregates",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 30, 2026",
+      "dateISO": "2026-11-30T14:40:57"
+    },
+    {
       "title": "DoubleVerify Terminates Credit Agreement After Merger Close - TradingView",
       "summary": "DoubleVerify Terminates Credit Agreement After Merger Close TradingView",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUZSZzB1MUdKVUdMVmJIV2xkUldCRVNicm1Obk5DNmRJd2pQTTNTWGJtd0dwYzk2X3lWSW92OEhBa3ZfVVNWOC1CenRkU180dHVBZXgtZWZwVzhZVjNiQ2V0dnhvOXZQalFxajBmSkwzR2ItTVJJSTBwc3NraXlXR2lXYk1vUHFidTJNeG1pUUFPMmJmdnhDZlpJSV91MkxDTkVPSVJ5NzZWMUdzcVFFazJHaERuUmR4amQ0bGNR?oc=5",
@@ -1187,6 +1356,19 @@
       "value": "",
       "date": "Nov 27, 2026",
       "dateISO": "2026-11-27T10:40:51"
+    },
+    {
+      "title": "MDA Space (MDA) Completes Blue Canyon Technologies Acquisition - TradingView",
+      "summary": "MDA Space (MDA) Completes Blue Canyon Technologies Acquisition TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjBhbERPaXhFeEtyRXo5MGNfVW5CZS14bEI1RFlxckVBRENvUEZGVGVFNWtndGw5Z1hBQmt3ZkZERVFRLTRSQXg1N1RwNjF4ZFlCcC1RcVdLSjl3YlZwV1VydVFRV2pIdDRDSEttcGgtZDI2cnYtZHJqNXZ5ZXl2blQ2bFR4MXpkZ2J5aE1QaWl2SzNaMnFjU3RVdjh2cmRZMDBsN09KSjEzclVwVHpkUzBYTnZ3YkJlenpKaFNLZw?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 27, 2026",
+      "dateISO": "2026-11-27T08:00:00"
     },
     {
       "title": "SCC Submits Binding Offer to Acquire ITD\u2019s Cement Business for THB2.7 Billion - kaohoon international",
@@ -2125,6 +2307,19 @@
       "dateISO": "2026-11-17T08:00:00"
     },
     {
+      "title": "Zalando SE (ZAL) PDMR Acquisition Disclosed, With No Price or Volume - TradingView",
+      "summary": "Zalando SE (ZAL) PDMR Acquisition Disclosed, With No Price or Volume TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQak9oNnE1RGNqXzd5ZjFOaWc5c29YSnJod3RGU3hMVVdIZEg0SGxKQjBsSG82WS01UmZqNG1nbWhxYV9DV3RlMnVnZW1JenIySERZLW51SUxKd2wtNWFZMHYyREJYYkNibGlzb0duT0t5VUVsMEtsYU9MVFlRLXlzOFlVUDYwT1NhcjBsZzJzcTE0akJpXzJkZGNlaVN0azZ5dWFQMjIzVkxXZ201UGZSNWU4b3ljTURkLTRMTXc3TGhrX1pMMXc?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 17, 2026",
+      "dateISO": "2026-11-17T08:00:00"
+    },
+    {
       "title": "Is Granite (NYSE:GVA) Completing New Construction Deals? - Kalkine Media",
       "summary": "Is Granite (NYSE:GVA) Completing New Construction Deals? Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTBwZGVpeUdzVmpHTUtGcDh6SlhrbDlsaWRfU3RCLWg3Z095UC1MUUs3OVJ5VVBUR0w4ZW9NUzcxa2NFZzM1VXJXT0xLUGJKRzdKcnRRb1d4aUJTbkVIbjd3QnNxTS1aY3NJU1h3aTVuT3ZLcjRjeHVobHREdzNpMUd0TnJibWFIWENhMnRMc1FHOXhOTzUtdGNucDlKSjdqcHpiWkRNVTVyc0FWQUo5cmVJMjRST1FTNWc?oc=5",
@@ -2749,6 +2944,19 @@
       "dateISO": "2026-11-12T08:00:00"
     },
     {
+      "title": "The case for a Hanwha-KAI merger, from Lockheed Martin to SpaceX - The Korea Herald",
+      "summary": "The case for a Hanwha-KAI merger, from Lockheed Martin to SpaceX The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XRWRGS3VtQTE4bzBjV21XS3B4blVfSGF0czJ4VENybkVjaG5GeWh3S1BFWUNTUWwzQVFoelZIMEFBMmRBc0tDVkVTS241cFByQlRVeWpWWQ?oc=5",
+      "source": "The Korea Herald",
+      "category": "Martin Marietta",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 12, 2026",
+      "dateISO": "2026-11-12T08:00:00"
+    },
+    {
       "title": "Thatta Cement, Fauji Foundation formalise deal on restructuring of PC Hotels owner - Profit by Pakistan Today",
       "summary": "Thatta Cement, Fauji Foundation formalise deal on restructuring of PC Hotels owner Profit by Pakistan Today",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVFEWkFOWXJlWGJzMnJWWGpocjZ0WnVMWlItakpWaWFCY0ZodDJZR0stdzBIZUZGTExSNE04WmU3OWZhSHVuc1NqNWhFdnpfeVNVUm80UUZWRWd6QTFMM09NT182eFdRU1lvYThhODdsZXJzYUJObDQzaHAwSmFxRDA1WVB3RWxZbFY5eDZnTHNZT0xRVW5lbFNKTU5LYmNqRExnbC1GRFY3Ny1GRG1OaEowLUI3SXdOcmd1ZGpSdWNxa3lIQnJJ?oc=5",
@@ -3085,45 +3293,6 @@
       "value": "",
       "date": "Nov 09, 2026",
       "dateISO": "2026-11-09T00:10:59"
-    },
-    {
-      "title": "Construction Partners Acquires Piedmont Paving in Georgia - Construction Owners",
-      "summary": "Construction Partners Acquires Piedmont Paving in Georgia Construction Owners",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdElfUVNEYUZiWHJQQkFhdXlwWTVpWm1MeEVERFY5dlYxVTlETFlSRjRZWDAyU0Vmb0dHaWM4MDBnNzc5eS1mdlExbDRjN0g0ZnI2UV8xdlRaQmhoRFBEdkdVakZPaVFzcUlhM1dXZ1NGb1BVYkFyN285eUlQYlctS2FXYXZsZDJ5ZGlQMTZ2cVl4TjdCVktiR2xOcnBISEZkNG1VdnpZZ29DMkpfWWdkT1MyUE10RnA0NFE?oc=5",
-      "source": "Construction Owners",
-      "category": "Asphalt Industry",
-      "keywords": "Acquired",
-      "sector": "Paving",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 08, 2026",
-      "dateISO": "2026-11-08T08:24:35"
-    },
-    {
-      "title": "Weekly Recap: Breach contained and Burdett acquisition completed - TradingView",
-      "summary": "Weekly Recap: Breach contained and Burdett acquisition completed TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHJqTmUwbDdjcEphVDJuM193RmNaWWdyYllTdGpOLUpQRWNEOUZ5cldYMG9GWC1uX2d2cDF3elpLeHlpWFZDMEJaYTdtMlY2eTlLdlFNMi1hc3I1emQwSmktM2ZVZFRBUXI0ZGpjZzRwWTc3STI5T1doMVBhRGVaMW1UU1pZZ01XcGdlbVNfME5LS2ZjanZQUC1PV1BDMDJfSHh4NXRWNDJDZm40emZEX2tMemNPUWJtY29FS25iOVRhenM?oc=5",
-      "source": "TradingView",
-      "category": "Holcim",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 08, 2026",
-      "dateISO": "2026-11-08T08:00:00"
-    },
-    {
-      "title": "Weekly Recap: Shares fall on deal concerns and H\u00f6ttges seeks merger backing - TradingView",
-      "summary": "Weekly Recap: Shares fall on deal concerns and H\u00f6ttges seeks merger backing TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb18ySC1ROXRIM2FnTTBMY3dlbGFLZnhUd0NWYU1hVC1SS3NhdlpPNUZGQW45SjBCYkozZE1ZQ0lxWF9veHJZWGdiNVlTQjU0eHBfSXNBdHV6aVFDWE5LdnlMd3o3TV9SQ3h2SGNXTkpzY2dsMkpUSDYxOTFvRVRnSG1KcHdVZXJiNmxxY0lCbElDS1dfeXNBOGluaEJzdUJVUTJwaFl5azZ2X0RiNnYwWWNSUFRha1NzblF4UUR0U083NlVlanJNZnFUUG5OejRMenc?oc=5",
-      "source": "TradingView",
-      "category": "Cemex",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 08, 2026",
-      "dateISO": "2026-11-08T08:00:00"
     }
   ]
 }
