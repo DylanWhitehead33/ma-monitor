@@ -1,10 +1,153 @@
 {
-  "fetchedAt": "2026-12-06T21:03:21.615030",
-  "totalArticles": 227,
-  "newToday": 21,
+  "fetchedAt": "2026-12-08T02:45:18.381751",
+  "totalArticles": 240,
+  "newToday": 24,
   "duplicatesRemoved": 10,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "Holcim Polska acquires three aggregates sites - CemNet.com",
+      "summary": "Holcim Polska acquires three aggregates sites CemNet.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXNDd19Xa1dOOElzN3pzRWIydFE0UUN3X2stYkd4N0JYRHEzY25mUmJoOTQtY2g0TWdoLWFMd1RuLU1WNkRfdmt1andlc3B4cFFmRGkxZEs1cnR3TXZaaml0MDNBMVNJWndXbFJNUDVidDdfaW1ITWJMdGl2SXpIbUw0TDlocXNUN3kyTnNCTUZJRjRUdnc?oc=5",
+      "source": "CemNet.com",
+      "category": "Aggregates Industry",
+      "keywords": "Acquired",
+      "sector": "Aggregates",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 08, 2026",
+      "dateISO": "2026-12-08T01:04:31"
+    },
+    {
+      "title": "Progressive Planet Expands US Presence with Acquisition of Pozzolanic Reserves in Oregon - Lelezard",
+      "summary": "Progressive Planet Expands US Presence with Acquisition of Pozzolanic Reserves in Oregon Lelezard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTdFS3pia042WXhRZ0ZHZ1hWZXZCWUNUZ2xJTXZWYUZPOWkxVFJRM1B1VldndWZERm41LWVMRUFnNzB1NWxhWVJ1UmdRUFkxSmRvdlJ0N1RYampKZjFNT2MzWHI5RXpqelV3VmNuYnNha0FESzRnbXpsNDFmTkdPb203U1JEMGN5bHY3VGZ4V0RTRDdISjFSeWJ3ZTRaYmptNlVxRVk2TlZwT0xVUElaVmxuRzk1SDhBa1RCOGh2X01JV0JETk5mZ1ZkLTJqU1A5?oc=5",
+      "source": "Lelezard",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T23:59:26"
+    },
+    {
+      "title": "Progressive Planet Announces Oregon Pozzolanic Reserve Acquisition Agreement - TipRanks",
+      "summary": "Progressive Planet Announces Oregon Pozzolanic Reserve Acquisition Agreement TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVG1ROEFtZVB2OVRudWdLd19iNEhZeXF5TmwySTJHS25laF91ZUFIb0FWMlVOczh6ZS1iRkdiRTh6TGRpRVljZE1IcjM2YmFmLWNOVjZ4azVDVkdCakVkbWJOanRUQXVBbzhveW1LRGR0MjlCSnJ4TVpmVjlHT2x3Mk8tU2FzWUZMb2FBVFc0alo0T09FY0t5MFNWNl9wZlJ3OEo0eHpfcFY3bXpxMGNzUHY1Y3hUOURsTVd4cTg5dFRCby1KV3QxNm9yZVR3VHQ1blRqZ2pUV1dlX081Y2NVY3R1UkI2OUlYYzlkOE90VU9GYXJSZmRQQ2JSRkNELVc2UUVVSQ?oc=5",
+      "source": "TipRanks",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T23:39:45"
+    },
+    {
+      "title": "Construction Partners acquires J.T. Russell & Sons in North Carolina - Investing.com",
+      "summary": "Construction Partners acquires J.T. Russell & Sons in North Carolina Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUE0zTVExcHRzVjRsUGZaNTJaazhsYkFTUHVQbnQwem4yQ0tFVDBmakk0YVlwY0I2anV5anhOa2hvZ2xidTJUTC1xX2xKaGsyNFEtd0g5THlaaUd1NlRtNy05LWZRdUcycFZpalRuc0l1azNJLUdpbTFnNElJWHp1LVZIb1I1SGRCekRyQVhhbDJ0bVFMcURLc1BMSWpZaGJUd2ZENjExRUROVzAyQm9EZDR5T1RhYzlJOVJtUXhHdw?oc=5",
+      "source": "Investing.com",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired, Investment",
+      "sector": "General",
+      "dealType": "Investment",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T22:01:48"
+    },
+    {
+      "title": "Construction Partners Adds Five Asphalt Plants in J.T. Russell Deal - Securities.io",
+      "summary": "Construction Partners Adds Five Asphalt Plants in J.T. Russell Deal Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcW1sVXAtXzh6WmdUWmpGeEMwbS1hYkc1WXRSbXE4cDhkb1ZaV2tyUWlBbTktVWFsbFdVWF81dXp0Y3R0TnYwT1JWZ2RZRDNJYmxDaDh0anFOcFdkeWxqMlVteTZNYWs3M0ZCTUNmdkh0NlBDVVBlMFIzejRteHNvWlRQSEJ5RnN5ajFUMnN0UnhpcWc5dUJNcg?oc=5",
+      "source": "Securities.io",
+      "category": "Asphalt Industry",
+      "keywords": "",
+      "sector": "Asphalt",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T21:45:07"
+    },
+    {
+      "title": "Construction Partners (ROAD) Acquires J.T. Russell, Adding Five Asphalt Plants - TradingView",
+      "summary": "Construction Partners (ROAD) Acquires J.T. Russell, Adding Five Asphalt Plants TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3ZkRzU4d1J3TU1NVnN0NTlYNXNEajFvRzVOazZNNENPd0U3aFRYTUlCSmtwb3YxM3otQzhMSnlOcW9JbjV2ZGdQZ2FPZ1lDSU80X0V1LS10dHR4d24yaUJINFZGcnpSRHFRbDV1YjlBMkwwUnFCQlhyLVFDQkphdDhHcE9GZlI4VnJqbjlhLXZISS10emprbDB2NlJ1V2Y4UVhWdldjS2VMMVVSRFZLMjZFUmY2MFBYWTRMR1Bma1F4TUx6WlVUX0QzdGdEY2F3M1E?oc=5",
+      "source": "TradingView",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired",
+      "sector": "Asphalt",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T21:15:00"
+    },
+    {
+      "title": "Knife River Acquires CalPortland Construction To Expand On California\u2019s Central Coast - Pulse 2.0",
+      "summary": "Knife River Acquires CalPortland Construction To Expand On California\u2019s Central Coast Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHYwblU5RjFOb2hDWldtcHZaZmYzSDVTbklwVUJhcVF1U3h2bzFUR1RiVDdmdDEtLVlranhoS3pzMmdXbFFTNURoOTFQNFZ3Rld1Q3dvS1dMck9PVkNpQ3pGaHlUSjRiZFp0eWFxQVdaT3B2Y3dTTHZIWWV2TnFYdTl4b3lOMGptRGlIb3dMaWJ5NjZ3ZFpNajdtNnVPM0dLTTVvYVZQNA?oc=5",
+      "source": "Pulse 2.0",
+      "category": "Aggregates Industry",
+      "keywords": "Acquired",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T20:02:19"
+    },
+    {
+      "title": "Texas Aggregates & Concrete Association Completes Merger With Cement Council of Texas - citybiz",
+      "summary": "Texas Aggregates & Concrete Association Completes Merger With Cement Council of Texas citybiz",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeW9fSzdmR1puNWJVNVVMLWRoVUdHYW1ld2tneUhhOF9WclZ4eWhvN1RISHZYeTBvbzdpbU9wWUJTTkZOX2I5Q2RpTlR5Z0dmUmRoTDF3QUphOGtWUXAyOFlhM21UZU5sd2MwSmRoOUNWWEszM3VZQ0hwMDFSeXc5d0RMZmE2OWR1Ylp2ajNkT0NrTVZjU0ZDeTA5Y3R5b3BieFcyRnlhZTZfSTM1ZHRQdG9YWmhuYm1pUDZFUjV0cw?oc=5",
+      "source": "citybiz",
+      "category": "Aggregates Industry",
+      "keywords": "Merger",
+      "sector": "Multiple",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T16:52:58"
+    },
+    {
+      "title": "Vocate Education Solutions Acquires FVI School of Nursing and Technology - The Manila Times",
+      "summary": "Vocate Education Solutions Acquires FVI School of Nursing and Technology The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVTcxT0FwcmVraFdOMDRZT3FFMGk1dUpxaW1BRmRQRnE2UFY5THNnUE5fd3VHNGtFVEdJRUplTnpTcjROelBlMjJrMXNuZlV2UW1Bck4yZy1ZNmZmZHFGaDhWSE5jb2Zaakthbmx6d1NMTHZYcmVVN1BQMDRmNHdXbndJZVpLeWRrUENvTkxHcEFSRUZ5STdMWDhiSTdDWjQ2ZWpDMGNiRTByV1JET202djI3ZmNEMEVtNVhLUjQ0RVdDb3VBR3JpZlNnWk9DVFpvU19YQlEtSEQ0bFh6NW1fN2N6Y0TSAeQBQVVfeXFMT1U3MU9BcHJla2hXTjA0WU9xRTBpNXVKcWltQUZkUEZxNlBWOUxzZ1BOX3d1RzRrRVRHSUVKZU56U3I0TnpQZTIyazFzbmZVdlFtQXJOMmctWTZmZmRxRmg4VkhOY29mWmpLYW5sendTTEx2WHJlVTdQUDA0ZjR3V253SWVaS3lka1BDb05MR3BBUkVGeUk3TFg4Ykk3Q1o0NmVqQzBjYkUwcldSRE9tNnYyN2ZjRDBFbTVYS1I0NEVXQ291QUdyaWZTZ1pPQ1Rab1NfWEJRLUhENGxYejVtXzdjemNE?oc=5",
+      "source": "The Manila Times",
+      "category": "Heidelberg Materials",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T14:05:12"
+    },
+    {
+      "title": "Martin Marietta (NYSE:MLM) Posts Record Revenue as Its Lhoist Deal Lifts Its Outlook - Kalkine Media",
+      "summary": "Martin Marietta (NYSE:MLM) Posts Record Revenue as Its Lhoist Deal Lifts Its Outlook Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWF9mRDJGZXR3a0QzMmd2WXR2ajJoNFgyRXpTNFdBYldlbzJ3RDN0aG9IMWFWNUV3U2tZenlHSXpHZGtOMXdKOV8yOVJkVmRyb3NfWDF3cEIzRjNMX2lKUTR1SGdkTDNEN1k5RVJPOEZlRkxabFAzSndZUFp6WWNMY0lFV1hVVFQ4YWY2eEtjNENfcXlZUjI4MVVRclRlV1VNbklIcGVLMU44UWRidU01dmpyekJWRjdPTHp2WjItZXhQMkREM285UmdGMjc3bVEzMTJySHBxVmZuWF9UMDBuaw?oc=5",
+      "source": "Kalkine Media",
+      "category": "Aggregates Industry",
+      "keywords": "",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T10:30:00"
+    },
+    {
+      "title": "Knife River buys CalPortland Construction in US$175m deal - CemNet.com",
+      "summary": "Knife River buys CalPortland Construction in US$175m deal CemNet.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNE1MdjJUNUxieU1FZm8xTXJ4Z2NOUmtteXpoNndDaGs4U3JfcnBBdjExUmV5dTNwM2Y2Y0VQaEJMRWk5cnRIZnVFS0JvVzhCQ2RHOGZpRVZYS0cyLTN6SlBOUU5tMlJ0eGdJNzhBa2M0NVdiRWtyTjQyZXRPY3pqc1Fwd1pobDlUTnBiNmZXVVoxMUJ5eDdaeDBkR283QkFPTnlwd3hB?oc=5",
+      "source": "CemNet.com",
+      "category": "Aggregates Industry",
+      "keywords": "",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "$175M",
+      "date": "Dec 07, 2026",
+      "dateISO": "2026-12-07T02:53:41"
+    },
     {
       "title": "ACT LAB and QNTM Announce Cannabis Testing Merger - Cannabis Aficionado",
       "summary": "ACT LAB and QNTM Announce Cannabis Testing Merger Cannabis Aficionado",
@@ -95,6 +238,19 @@
       "value": "",
       "date": "Dec 04, 2026",
       "dateISO": "2026-12-04T09:30:28"
+    },
+    {
+      "title": "Key facts: Safran's \u20ac3.92bn Theon deal; targets \u20ac100m annual profit - TradingView",
+      "summary": "Key facts: Safran's \u20ac3.92bn Theon deal; targets \u20ac100m annual profit TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblMtOUlKQXQ2dzc3aW5vRW1XVW1rZGJhdjhJWUI3SU05SkJwcWYtNjZ6U3NTSU5UTkw0N1JkYlJ4dnJsc1BqbUFyMGw2MkRhelNtUWlfaDM0UEFGWkhvVlhHMkRDeG5rQzl1X0hjNlFKUHZMdlc3RXBDUWVoUlVzQ0FqazNVNTlzSFp6S3IwY2FXM1lveW1TSjNCb3o0SWtPdS1LWnpHZkZxRnJZS2hMaFJkWTZ4cDFZZjZiU1pvTmU1clE?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 04, 2026",
+      "dateISO": "2026-12-04T08:00:00"
     },
     {
       "title": "FORTEC Elektronik Aktiengesellschaft (FEV) Reports Manager Acquisition - TradingView",
@@ -381,19 +537,6 @@
       "value": "",
       "date": "Dec 01, 2026",
       "dateISO": "2026-12-01T19:32:28"
-    },
-    {
-      "title": "Knife River Acquires CalPortland Construction, Expanding California Central Coast Operations - citybiz",
-      "summary": "Knife River Acquires CalPortland Construction, Expanding California Central Coast Operations citybiz",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdURXNXk4YmpvRUhlOXhoWFFBX2xESlNYc2VwRDNNbDByaTNidXpnOE10ak1jMjNHWHlRSDY2TVVqLU5mcV8tM05sdzJ2OUp1bWgwNlpKcVlXVEZwM1plME9UUDJhd1VpWE1ESkczWTd4eVl6WDBJeGhVQW1kN3lwZmU3OEliRU9kUmpUOVpHckU1Q0czMFF6SzdPZkExb1ktVDJLaVpXZUh5Z2praW1KbUJGVUdqSndkRE9rRnJjcnJmZ2hUNjVGWVRn?oc=5",
-      "source": "citybiz",
-      "category": "Ready-Mix Industry",
-      "keywords": "Acquired",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Dec 01, 2026",
-      "dateISO": "2026-12-01T17:11:34"
     },
     {
       "title": "List of 18 Acquisitions by Breedon Group (Dec 2026) - Tracxn",
@@ -1384,6 +1527,19 @@
       "dateISO": "2026-11-22T14:00:59"
     },
     {
+      "title": "Weekly Recap: Banking unit merger and Evgeni Kaplun named risk chief - TradingView",
+      "summary": "Weekly Recap: Banking unit merger and Evgeni Kaplun named risk chief TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEVXczNrTmpzMkdodVoxdmNGdm5tdkJXbkgtNzRSVWhoYllLTjBPaHN4Ym96TmtUZjAxcFpLZXVJZ29uTUtmSFNSazdZN2VodzZOZWdGeTRvU3h4MEpqWmlyQ1RyMEdaSkFyYWxoOTFxT2gyT09xQ3JPQWxyMldFUVlPSWtqNmVaOEJjWGd1Nm9BQlRoeDNmR3F3OWVtVGxLNXVfMldwVTBXMUVKUUdrYUk2R3Z1M3VMTnlyVzdIY243ZzVwbGZFZA?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 22, 2026",
+      "dateISO": "2026-11-22T08:00:00"
+    },
+    {
       "title": "SC Quashes Odisha\u2019s Land Acquisition For Cement Plant Over Lack Of Gram Sabha Consent - OdishaBytes",
       "summary": "SC Quashes Odisha\u2019s Land Acquisition For Cement Plant Over Lack Of Gram Sabha Consent OdishaBytes",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekNDV21INFdPLXZPUmRWSWp6eXBJNjJBUGpYYWNpUHFnVkFBSV9FME1sX3NsVTlkcXRjdVh6VUt0SFpzMUc0cGM1cGNncFJRZGRTOEk4VEI3MUNxUy13ek5qOHhjTTBTdU9WZnVOc041cGdkMnE5b1NKTTUxOVVOcmYwMnRaUm1WN05jSC1tRm1qb2sxemktbDF3Wk1uamtjb0xPM19KZ1U2RVBLVXfSAbMBQVVfeXFMTzl3R1M5T2hpRUVGRnFBRWRBemI3SFBibHpSRVdSbTV4ZkFpZkpta1dibFAycVBqb0pyV1FHNDBfcURSU3AzZ0hZYkR4N3VMaFp0eXRzYXFBQzVnNHIyeGhxbzZoaGVzM3pJNXgtOEhmNnRfUmpSa2hWYS0zU2pxSFdTMm5iaXRaN3lqdHJXZXZNb1lWMkNoNC1DeGJVejZIU19rZEYza3ZjN3dVZzZGZUhNRGM?oc=5",
@@ -1904,6 +2060,19 @@
       "dateISO": "2026-11-18T08:00:00"
     },
     {
+      "title": "Rosa Ventures Ltd. to Be Acquired for 90% of Resulting Issuer - TradingView",
+      "summary": "Rosa Ventures Ltd. to Be Acquired for 90% of Resulting Issuer TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1dQRzRxekFZdlNqYXZtRDdYSG9xZTRzNzBTSC1obTI2TmJUMUd1V29nZUIzLURjdXRSOUtIX2RfRFVCZ3RRdjExOUVud0NkYk9pRVVrS2U2MTl1QVFOS0lPNnpoMkpQZ3lDVzhKQUVkT1dVa1N0a0RDV3FRN0wwLWk0UDg4OGVvb0puNHNfRjBhNjdLN3o3TG1fYlYzMi1VYVlQVy1FOUlaamdRYUVTYm1DeXJJNEpobUJPZVdB?oc=5",
+      "source": "TradingView",
+      "category": "Cemex",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 18, 2026",
+      "dateISO": "2026-11-18T08:00:00"
+    },
+    {
       "title": "Granite Acquires Utah And Tennessee Businesses With Over $175 Million In Expected Revenue - Pulse 2.0",
       "summary": "Granite Acquires Utah And Tennessee Businesses With Over $175 Million In Expected Revenue Pulse 2.0",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUVaRmpHUkZMdUUxQU13eEJLcWxsUnF4eWU0bVQ2TGdUVlUtUlp4QmZqSFZmY3VKdmlFbXNuZHhGMmNLdjdmTUZRU292YVNHRE1vMVF6ZDNsV2xKZG1XYk10aHlqNzZqd21Tb0g4UjVoNnBrVlZ3Nl9VWVh1dEVuR0d4NmRaVVRUR2h1OFdJUHFkQy1CWmFsaEgySzR6ejZFcG9UejdsVlBzTlJN?oc=5",
@@ -2237,6 +2406,19 @@
       "keywords": "",
       "sector": "General",
       "dealType": "Acquisition",
+      "value": "",
+      "date": "Nov 16, 2026",
+      "dateISO": "2026-11-16T08:00:00"
+    },
+    {
+      "title": "Gatron merger shifts 32% stake to direct shareholders - Profit by Pakistan Today",
+      "summary": "Gatron merger shifts 32% stake to direct shareholders Profit by Pakistan Today",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOFYwNURuTUdXY280NU5HM2ZlWFFRTFQ4QVVsb3lzVEh6WGZDVkZjaFFCNzRqdE1MSFU4akYzT3pGN3lxcUNsanIyWGNZNTN5aER6Zkc1T3dzcW45cklHUzI5M0VncE1pdVUwX1hUOUJHZmg5N2hwMHRoVFh3eUlrUGk2cldJUHRMWnRwbjFDd3VxUkdCVlp3V0dTZTdfYXpVWlZNNWhKR0dlM2h4OGJFeUtVdWxKenBHNkVR?oc=5",
+      "source": "Profit by Pakistan Today",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
       "value": "",
       "date": "Nov 16, 2026",
       "dateISO": "2026-11-16T08:00:00"
@@ -2942,19 +3124,6 @@
       "value": "",
       "date": "Nov 08, 2026",
       "dateISO": "2026-11-08T08:00:00"
-    },
-    {
-      "title": "Holcim stock: Q3 momentum meets Burdett acquisition close - ad-hoc-news.de",
-      "summary": "Holcim stock: Q3 momentum meets Burdett acquisition close ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRFpteW12bVhiVHRZYTF5eDVaNFMtNjFvbGlFSFZWQnN4dzZ5LVJyS04wSC0xRWJRY2xPMExqTDNUSGNvRWFNNnNVYUxBemk0WXpPOEtiR0VfQmRONmktM0ItYjNaZkVxQ0tmeUNDSEE4S05WaDJYU05vR09uSWVyelhnMFFNdkZSVW1MZ2UyOUlidUxmYVZJSElEQ1c1ZHRWT2pudW53TzZQZkFLckljRmJ6dTNfampST0RZ?oc=5",
-      "source": "ad-hoc-news.de",
-      "category": "Aggregates Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 07, 2026",
-      "dateISO": "2026-11-07T10:50:41"
     }
   ]
 }
