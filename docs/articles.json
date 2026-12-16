@@ -1,10 +1,36 @@
 {
-  "fetchedAt": "2026-12-15T10:30:50.502597",
-  "totalArticles": 245,
-  "newToday": 18,
+  "fetchedAt": "2026-12-16T06:18:27.320334",
+  "totalArticles": 249,
+  "newToday": 14,
   "duplicatesRemoved": 10,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "Hoffmann Green builds on French projects with SEG-FAYAT deal - https://megaproject.com/",
+      "summary": "Hoffmann Green builds on French projects with SEG-FAYAT deal https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWl9sRW12QnJjRWE0c1ZyXzBhTE9mc21UVWxEem5HRkE3bnJ5TUtfZldxZHZhOTdjcG82cExydWV5ZVNmelFfRUhYWnVfVExnMTl2QVd3R0FyRnp5cDRYUkd2UmswZjZkRmtGLURMdkFndng4Yjl1bXlHd0s5QTBsbzNVREd5MmtpNnAyUVdaTTlJNDM1ajJzMHFyQmU?oc=5",
+      "source": "https://megaproject.com/",
+      "category": "Rock Products \u00b7 Cement",
+      "keywords": "",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 15, 2026",
+      "dateISO": "2026-12-15T20:18:51"
+    },
+    {
+      "title": "NaCC, industry players oppose bid to revive cement merger - The Namibian",
+      "summary": "NaCC, industry players oppose bid to revive cement merger The Namibian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGc2TnZXTURhczkwMm0zSGtzOVBoZG52VVVpbTFnYlFqSjF3ZjhoWVNXUFRYdEduak80LUxvV1NSdllNZWhSdDd4OTM2WEVpYXpwaXFMdlJqOW5wRHdwSE9nYkw4VzBOZVotRmN2Tm1KeTVmZk1NTldoR1FqSUtoUDN4THRXdUJvWDNHZEpB?oc=5",
+      "source": "The Namibian",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 15, 2026",
+      "dateISO": "2026-12-15T13:00:00"
+    },
     {
       "title": "Devon\u2019s Permian Purchase to Extend Drilling Inventory, Cement Top Spot - EnergyNow.com",
       "summary": "Devon\u2019s Permian Purchase to Extend Drilling Inventory, Cement Top Spot EnergyNow.com",
@@ -108,6 +134,19 @@
       "value": "",
       "date": "Dec 13, 2026",
       "dateISO": "2026-12-13T01:56:35"
+    },
+    {
+      "title": "Holcim stock: Titan to acquire Romanian AAC business - ad-hoc-news.de",
+      "summary": "Holcim stock: Titan to acquire Romanian AAC business ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1d4SG5rX1RTalZ2dTM1WU40QUNLd2l1ZDliREg4VE1kQkxWcEhfMUdFanJDQzJzNkd3Vkd4SUxxZW5XV1BHU0hFMDlzZl96anVJMTdrODU5YkRKMjRKSm03a09oMG9JbElpeVZ3Z1YzUEVkbWlqYTFkNnZ6Y2p3ZFRzMkFXaXlrdFNtYlpMRGNEWlBkYktHRWkxUjJ1bnh4aHhzMHplUTlESUlEa0NTVWRvejc?oc=5",
+      "source": "ad-hoc-news.de",
+      "category": "Holcim",
+      "keywords": "Acquired, To Acquire",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 12, 2026",
+      "dateISO": "2026-12-12T10:40:28"
     },
     {
       "title": "Back-to-back mergers cement Hogan Lovells' hold on New York - Reuters",
@@ -394,6 +433,19 @@
       "value": "",
       "date": "Dec 09, 2026",
       "dateISO": "2026-12-09T18:50:00"
+    },
+    {
+      "title": "List of 22 Acquisitions by Construction Partners (Dec 2026) - Tracxn",
+      "summary": "List of 22 Acquisitions by Construction Partners (Dec 2026) Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFJ2blpKcWFNZFQxOUQzcVFjVlRvV1hLYnhUZUlzbTRPQzNtYjZwbmRCMnRWUUtQZTNWeC1ROXZwRWJDNklTR1VjaFl5YlZFaHRZdzZvd2tKVDI3T2NiNEdpeFc2ZURuSHp6dU44X3FpUzQ2WmxXSWVSdGV1d1NIcjd0VlZYdlViclVHU3dlUFllN2NodzZwdmI2QUk2cFBSTkFDZ1ZIcHZtQnU5bFRobnNvaGRLR09z?oc=5",
+      "source": "Tracxn",
+      "category": "Paving Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 09, 2026",
+      "dateISO": "2026-12-09T17:20:28"
     },
     {
       "title": "Fairmat acquires Bonna Sabla to accelerate the uptake of recycled composites in new markets - JEC - Connecting the World with Composites",
