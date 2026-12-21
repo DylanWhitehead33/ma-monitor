@@ -1,10 +1,23 @@
 {
-  "fetchedAt": "2026-12-20T17:35:38.502066",
-  "totalArticles": 215,
-  "newToday": 21,
-  "duplicatesRemoved": 18,
+  "fetchedAt": "2026-12-21T21:25:31.157583",
+  "totalArticles": 214,
+  "newToday": 23,
+  "duplicatesRemoved": 21,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "What's Happening: Alabama company acquires Lexington asphalt property for millions - Lexington Dispatch",
+      "summary": "What's Happening: Alabama company acquires Lexington asphalt property for millions Lexington Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbk1zNFlqdTVQamxLaXR0NndoNUxwb3o4UWdybTlZekxmMUFIOFptYl9zdjNHa0NfZDcwR3BPMk5FZDIwYjZLdmwyRHJOU1RDdlVjTDRJTUtGU2NMd3k5RGpVRzhpcDAydElXMG9lWHY4TGIwR2o2V1VxanJVNzBSSkNkMUE1aEdpOVlNYS1XMXROaFFZLVBnN3dBT1pIVEZ0aUN0akFFSDZfc0NhaWtYNHBkanVFZy15NGpoeHlNVUVZNlhYUE1sWk5jcFhURldMOHF6QmNlTFBZM3NYa1pfMFRiWFRhRjVKdWk0MS1sQ3J6U1FBUVJJXzZlYjRfaXNZNTBj?oc=5",
+      "source": "Lexington Dispatch",
+      "category": "Asphalt Industry",
+      "keywords": "Acquired",
+      "sector": "Asphalt",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 21, 2026",
+      "dateISO": "2026-12-21T10:00:00"
+    },
     {
       "title": "National Cement Co Board To Discuss & Approve Acquisition Offer By Al Ghurair Investment - TradingView",
       "summary": "National Cement Co Board To Discuss & Approve Acquisition Offer By Al Ghurair Investment TradingView",
@@ -771,6 +784,19 @@
       "value": "",
       "date": "Dec 10, 2026",
       "dateISO": "2026-12-10T11:31:15"
+    },
+    {
+      "title": "Ramco Cements completes merger with Ramco Windfarms effective Dec 10 - scanx.trade",
+      "summary": "Ramco Cements completes merger with Ramco Windfarms effective Dec 10 scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVpkRGtzT1o0aVR0eUwyZ2FNOHRkRzRETGtWNURCOEFqOTBzeFRaeGxaZWMwTnRnTjRuVHZJNjNSX2hpV1J5YWhLSGdCT0xSWU5MdUhVaGZtT2xQcjNjRVJ2Q2pXdzdXakFlakRiU19zVDVVc25QXzltLXdsalVVVWZKQ3FlSVFfWWhFZzBQUVJUS2tCRmxkQnJTSDFDSWRMTDVBTXFEbzhmMkZoSXFma3NhejA?oc=5",
+      "source": "scanx.trade",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 10, 2026",
+      "dateISO": "2026-12-10T08:00:00"
     },
     {
       "title": "Titan to acquire Holcim's Adjud autoclaved aerated concrete plant in Romania - Id\u00e9al Investisseur",
@@ -2760,45 +2786,6 @@
       "value": "",
       "date": "Nov 22, 2026",
       "dateISO": "2026-11-22T08:00:00"
-    },
-    {
-      "title": "SC Quashes Odisha\u2019s Land Acquisition For Cement Plant Over Lack Of Gram Sabha Consent - OdishaBytes",
-      "summary": "SC Quashes Odisha\u2019s Land Acquisition For Cement Plant Over Lack Of Gram Sabha Consent OdishaBytes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekNDV21INFdPLXZPUmRWSWp6eXBJNjJBUGpYYWNpUHFnVkFBSV9FME1sX3NsVTlkcXRjdVh6VUt0SFpzMUc0cGM1cGNncFJRZGRTOEk4VEI3MUNxUy13ek5qOHhjTTBTdU9WZnVOc041cGdkMnE5b1NKTTUxOVVOcmYwMnRaUm1WN05jSC1tRm1qb2sxemktbDF3Wk1uamtjb0xPM19KZ1U2RVBLVXfSAbMBQVVfeXFMTzl3R1M5T2hpRUVGRnFBRWRBemI3SFBibHpSRVdSbTV4ZkFpZkpta1dibFAycVBqb0pyV1FHNDBfcURSU3AzZ0hZYkR4N3VMaFp0eXRzYXFBQzVnNHIyeGhxbzZoaGVzM3pJNXgtOEhmNnRfUmpSa2hWYS0zU2pxSFdTMm5iaXRaN3lqdHJXZXZNb1lWMkNoNC1DeGJVejZIU19rZEYza3ZjN3dVZzZGZUhNRGM?oc=5",
-      "source": "OdishaBytes",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 21, 2026",
-      "dateISO": "2026-11-21T07:14:13"
-    },
-    {
-      "title": "Dalmia Cement Appoints Sunayana Basu As East-Central Talent Acquisition Lead - BW People",
-      "summary": "Dalmia Cement Appoints Sunayana Basu As East-Central Talent Acquisition Lead BW People",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjh0SHF6bUljeFZPWmdCdmpXdy1fRy1nSmVVNEdPOHViX0FqTFJ0TFpXNHUxLThwSG8xZjVQQ3pZWWo3U3NwOWtCZnZVT0JUeGYwbDZ4NG10X0hKcTZEV3FNdGVVai1sQWZOSzd0elFJeE1PVGtVZjN2aWhTYklTUXZGdko0REZ0cnMwQnJuWmhlblI3U2UzWnIwQmhQMWZnMzF0QnM5OTlJUVlrWXNlZTRtam9lZw?oc=5",
-      "source": "BW People",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 21, 2026",
-      "dateISO": "2026-11-21T06:30:14"
-    },
-    {
-      "title": "\u201cFixed match\u201d: SC quashes Dalmia\u2019s land acquisition over bypassing Gram Sabha consent in Odisha - Maktoob",
-      "summary": "\u201cFixed match\u201d: SC quashes Dalmia\u2019s land acquisition over bypassing Gram Sabha consent in Odisha Maktoob",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamVHa3ZvTGZPTVd3NVdHTzNpY0JhbDVxVlNtdHRCNFFWTUpGUW1ZZzFDY0N5ZENJQl9FSEl4MGVENHBKUmdWcFNzdV9JVHNhU18yVGJfRWUwcEJyWWUxc041RjZ4UU9GZkJtT3U1V2x0aTBNM2xnQVhVM1JhRW43cmo1QmZablg3M0EwN2phMjd4a3dJaVhDaktsR3gybDJWMEtaWE1CU0Q0UHlkcEdGVUpnVFFTaHdiNHpDU29FSk9QVXF6UDNydDBlekF3LTRSN3c?oc=5",
-      "source": "Maktoob",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 21, 2026",
-      "dateISO": "2026-11-21T02:56:00"
     }
   ]
 }
