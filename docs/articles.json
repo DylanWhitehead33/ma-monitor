@@ -1,10 +1,62 @@
 {
-  "fetchedAt": "2026-12-21T21:25:31.157583",
-  "totalArticles": 214,
-  "newToday": 23,
+  "fetchedAt": "2026-12-22T19:47:25.303410",
+  "totalArticles": 216,
+  "newToday": 25,
   "duplicatesRemoved": 21,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "The top 5 acquisitions of 2026 - Equipment Journal",
+      "summary": "The top 5 acquisitions of 2026 Equipment Journal",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlpNd3pMVEdaVHphdEJUOWVzVVVianNsMUVsR3kzWVV3QjRrWHdqaTZRX3pXQmZuTEcyWWJTUlBuUExnZEQ2WUxHdjNZNWhEU1pzZkZDNkFhWnhydTJaemNNaEVNOFpmb3JTN2lhS1QzbHh4UmQ5cVR3aGdlY2FHLWJYTWhXLXotNWc?oc=5",
+      "source": "Equipment Journal",
+      "category": "Aggregates Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 22, 2026",
+      "dateISO": "2026-12-22T09:12:00"
+    },
+    {
+      "title": "Sapphire Fibres approves acquisition of 100% stake in Sapphire Mining Exploration - Profit by Pakistan Today",
+      "summary": "Sapphire Fibres approves acquisition of 100% stake in Sapphire Mining Exploration Profit by Pakistan Today",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXhlRFZ5Q294S09BNV81ckdfYnJQcG10eUt1ZzJtVUtsOTYwVUlmZUJoMXQtTFBnYUN3VHlPUGhzSTI1NWMwaW5YN2JtVndKMUJaeFd0N2tLUG5mQjhReG9BX0s3SUlSeUhsemVfS2NzMENxaVZWQ2diVXI4WTl1WUxwSWJTSFg3djZEZU9xYmU2NlkyazJMQVJvUDZaRUlTVTNFTzlRUHNGRF9rbjRsMXBWOWN6MTJmc2p1UkhVeVhzV2ZWNzlERm1zVmIwUmc?oc=5",
+      "source": "Profit by Pakistan Today",
+      "category": "Cement Industry",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 22, 2026",
+      "dateISO": "2026-12-22T08:55:13"
+    },
+    {
+      "title": "NCLT Approves Orient Cement Merger with Ambuja Cements - Construction World",
+      "summary": "NCLT Approves Orient Cement Merger with Ambuja Cements Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2cyYUVRS0JUajJhMl9FSGtRUFFSZUQyaVNKQWNjd0cwTDB0SDdKaHQxalp4T1NYeDFXejhFQ0pBbFJ3ODRCLVBKRmtBVXFoZzdBZm5uZVloNDk4NGpJWlJpdnkxMkI2TTRYUmRQaC1OMWE3X1NqekFjeVlOX3ZSa3hYTUNxdUJKNm15dDFhNDBtM3hsbklXU1NEN0N0dGY5TjZ0SUlIVWtKZw?oc=5",
+      "source": "Construction World",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 22, 2026",
+      "dateISO": "2026-12-22T06:07:18"
+    },
+    {
+      "title": "EQS-News: Glow Holdings Outlines Plan to Develop and Commercialize Newly Acquired Quantum Stratos Mining Software for U.S. and Latin American Markets - Finanzen.ch",
+      "summary": "EQS-News: Glow Holdings Outlines Plan to Develop and Commercialize Newly Acquired Quantum Stratos Mining Software for U.S. and Latin American Markets Finanzen.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVDBqQXJ2R1RhUmQ3TzVBS2pGRmp3QVBFLUV1cnRiYzVSOEZUZG4xV252SXhlZ1Q4VFRIS0o5VkYzSktESXNxd1ZEV2JoODVCWFFKOWM4NWZFZGV5dTc5T1NiQUgzd09rNmxXbEJUZjZQR0tfZkV1WEZwdWRxbW1taG9PbEdVcFRidVpIOTl0ZzdfMXRTZFpZa0pMcDJwemVfUG4tZTNhVVdvWXBZSVhEeGNqVVNKbktUNEl5cWNrQkh4blB6UHQ1QllzWTczb29wNFk4clFUQ0RPV0l2d2x1czNMczRVdXFTS0NMeFY3V0dIc3VQMC15ZlgyNGhOM1dJVHd2OS1RWXU5OHZBY2p3TEkzaHdEU2xDS2VMLW8tSHc5Tm0wZm5vVQ?oc=5",
+      "source": "Finanzen.ch",
+      "category": "Amrize",
+      "keywords": "Acquired",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 21, 2026",
+      "dateISO": "2026-12-21T13:17:51"
+    },
     {
       "title": "What's Happening: Alabama company acquires Lexington asphalt property for millions - Lexington Dispatch",
       "summary": "What's Happening: Alabama company acquires Lexington asphalt property for millions Lexington Dispatch",
@@ -69,19 +121,6 @@
       "value": "",
       "date": "Dec 18, 2026",
       "dateISO": "2026-12-18T09:47:15"
-    },
-    {
-      "title": "nclt approves merger of orient cement with ambuja cements - ETLegalWorld",
-      "summary": "nclt approves merger of orient cement with ambuja cements ETLegalWorld",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWllETm5sRWRoRWNlSVhQYXUxdTZTcEtoZnpfZFdBR0dBNmNhVGNIV2h2RFVzRnh5ZEVtTFRHYmo3TzR2cURvYlpHUk1mNjQzZFZGRHMwWlRmT3VMQmVBdUV1dG9BMmJHT09GWU9zdTBCVDU5azZaOTQ4RE1qeXVfTnVFWkpsNFpnSTRKdnphcEJCSUREajVtUno0aDVfMnExX2c3NkdpUQ?oc=5",
-      "source": "ETLegalWorld",
-      "category": "Cement Industry",
-      "keywords": "Merger",
-      "sector": "Cement",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Dec 18, 2026",
-      "dateISO": "2026-12-18T06:52:08"
     },
     {
       "title": "NCLT Ahmedabad Approves ACC, Orient Cement Mergers With Ambuja Cements - LiveLawBiz",
@@ -2359,6 +2398,19 @@
       "dateISO": "2026-11-28T08:00:00"
     },
     {
+      "title": "Devyani International Gets NCLT Nod for Subsidiary Merger - Rediff MoneyWiz",
+      "summary": "Devyani International Gets NCLT Nod for Subsidiary Merger Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXFaTWNnSzRPVTRWdHlHS2VtU3VEbkNjLXdGcDQ5U1FMTWNFVmtyQlNqdzBxSmZqM0N1Rk4waHJ0YUpaSk81ems5WlVoYjRVNVNTYUFLMjk1XzNXWVNBTktoUEpCM243STBBVkdsUmo4MHdXelVPaWE3cXRtSkxHZzRsdWxGYnFuTlRTTldZUzdOaW9kU04wbmRNM1p5ZHF1VWZidF9IU0dpa3AtNWfSAbMBQVVfeXFMT1MwdlpEMUtNRmhEc2V5NDlZQlVsOEJGeV80V3hrU0daMmcwNXoxdFh1T2l5b0loUUR2OVJfUjdZS0kzbUk2Q3VmNHhRanBnWnUyVTZKLXpVWG5ibElFNmtEVlNIcHVQWXlYRlFTSXpfX1ItemZqTlVuM0ViNDE1WC1zWnA1aktXVnpFYTh6VTlCVWYxS0Nic1hRSjVoTTVsUnhTMm1vNFpfSkNsT2RybTJDNVk?oc=5",
+      "source": "Rediff MoneyWiz",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "General",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Nov 28, 2026",
+      "dateISO": "2026-11-28T08:00:00"
+    },
+    {
       "title": "Huaxin Subsidiary Completes Tranche 1a of Holcim Philippines Acquisition - TipRanks",
       "summary": "Huaxin Subsidiary Completes Tranche 1a of Holcim Philippines Acquisition TipRanks",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3hkYVpCSm5LSm16dXZfd0J6cWw4UDlmcHlsLTIzS1FiNThKZUE5SF9sckZGZEEwb29tQjduTmVBM1hCVUJmckZZQzlRUEEyY0d4dnZrWDVKVXdaQ2RxUWQtYkk0YUg3SjhVUGxQLTJXbUR1VGR3VGdCel85REVhc2JBZWJSM3g0SEtYYW5YUVdLZHZPdWNrWUhZd3pKSEN5aTQtaTJFRkFOVWdNUlZYdGxBZGp3aVRuZlF1OW9LLUV4Zw?oc=5",
@@ -2760,32 +2812,6 @@
       "value": "",
       "date": "Nov 22, 2026",
       "dateISO": "2026-11-22T23:50:00"
-    },
-    {
-      "title": "Dalmia Bharat completes JAL asset acquisition, capacity rises to 54.7 MnTPA - scanx.trade",
-      "summary": "Dalmia Bharat completes JAL asset acquisition, capacity rises to 54.7 MnTPA scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTFRU1hTVmJ0MHlTVmR6X2ItLUpGZGEzZUpiUU8wLUdwSmc1ZnBEWEh2UngtTXE2MFhMeDNUemF4SW9wUmhCbmNvQmdjbzIzeTF0dERLeXlRRnItaU1VRTVnb1lNLW9xdUxKa1hiYl81VG5Qc0wzVEdmeUwxMHhKektEd29FSDdQSnZ1dlN6bzk3QzJGdGhUUUY1Y0ppanlPc09abDRZcUg4ZTdnX3h2bg?oc=5",
-      "source": "scanx.trade",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 22, 2026",
-      "dateISO": "2026-11-22T14:00:59"
-    },
-    {
-      "title": "Weekly Recap: Banking unit merger and Evgeni Kaplun named risk chief - TradingView",
-      "summary": "Weekly Recap: Banking unit merger and Evgeni Kaplun named risk chief TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEVXczNrTmpzMkdodVoxdmNGdm5tdkJXbkgtNzRSVWhoYllLTjBPaHN4Ym96TmtUZjAxcFpLZXVJZ29uTUtmSFNSazdZN2VodzZOZWdGeTRvU3h4MEpqWmlyQ1RyMEdaSkFyYWxoOTFxT2gyT09xQ3JPQWxyMldFUVlPSWtqNmVaOEJjWGd1Nm9BQlRoeDNmR3F3OWVtVGxLNXVfMldwVTBXMUVKUUdrYUk2R3Z1M3VMTnlyVzdIY243ZzVwbGZFZA?oc=5",
-      "source": "TradingView",
-      "category": "Cemex",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 22, 2026",
-      "dateISO": "2026-11-22T08:00:00"
     }
   ]
 }
