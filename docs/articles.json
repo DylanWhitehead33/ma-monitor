@@ -1,10 +1,36 @@
 {
-  "fetchedAt": "2026-12-22T19:47:25.303410",
-  "totalArticles": 216,
+  "fetchedAt": "2026-12-23T19:26:24.311101",
+  "totalArticles": 212,
   "newToday": 25,
-  "duplicatesRemoved": 21,
+  "duplicatesRemoved": 23,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "NCLT approves merger of Orient Cement with Ambuja Cements - PropNewsTime",
+      "summary": "NCLT approves merger of Orient Cement with Ambuja Cements PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlUwa1hKR2F5OXBjNHIzYXJ3aUtiTjJuT3U0bTJIdWdhRVBvQy00WGV1ZEstNjFFUFBCbGY5WFZRQm1LT1lMVkFrTkpUY3VuOGF0OUVPMER5M0RBYXUzMWJCcWRzM0JDRTdMdEZqMURPaG1zbVdYWDQ4WTZWRlVKSDY3ZW9tazZOTTdJWE9lS0VXTE5yaWtIR2gzeUl6eHFqNEg3VGlWNzJXVDEzMWc?oc=5",
+      "source": "PropNewsTime",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 23, 2026",
+      "dateISO": "2026-12-23T18:30:00"
+    },
+    {
+      "title": "Orient Cement Merger with Ambuja Cements Approved: NCLT Ahmedabad - TaxGuru",
+      "summary": "Orient Cement Merger with Ambuja Cements Approved: NCLT Ahmedabad TaxGuru",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlFQYjFqWFkwNHVsQ1dxRVBkS2tKRmZDMEwwNVdvblp1TWRRUXJFQl8ySWxTNHIyQXBmNjJWaGk0NUE3QnduWktQWEhaXzRoV3lKLVFMVlZNdjM0SVRhUE5DZWFabndFUUowVUxUakFBYjJwOG5PSkszS1FtZGxFb3pzNkx5TzY5Y1o2WkE0TkppTWlsVW5Zc1g0bU9JUUF6NURYXw?oc=5",
+      "source": "TaxGuru",
+      "category": "Cement Industry",
+      "keywords": "Merger",
+      "sector": "Cement",
+      "dealType": "Merger",
+      "value": "",
+      "date": "Dec 23, 2026",
+      "dateISO": "2026-12-23T11:45:58"
+    },
     {
       "title": "The top 5 acquisitions of 2026 - Equipment Journal",
       "summary": "The top 5 acquisitions of 2026 Equipment Journal",
@@ -32,17 +58,17 @@
       "dateISO": "2026-12-22T08:55:13"
     },
     {
-      "title": "NCLT Approves Orient Cement Merger with Ambuja Cements - Construction World",
-      "summary": "NCLT Approves Orient Cement Merger with Ambuja Cements Construction World",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2cyYUVRS0JUajJhMl9FSGtRUFFSZUQyaVNKQWNjd0cwTDB0SDdKaHQxalp4T1NYeDFXejhFQ0pBbFJ3ODRCLVBKRmtBVXFoZzdBZm5uZVloNDk4NGpJWlJpdnkxMkI2TTRYUmRQaC1OMWE3X1NqekFjeVlOX3ZSa3hYTUNxdUJKNm15dDFhNDBtM3hsbklXU1NEN0N0dGY5TjZ0SUlIVWtKZw?oc=5",
-      "source": "Construction World",
-      "category": "Cement Industry",
+      "title": "SA Tech targets \u20b9200 crore revenue post-Mindpool merger in FY27 - scanx.trade",
+      "summary": "SA Tech targets \u20b9200 crore revenue post-Mindpool merger in FY27 scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0h0cnZUYWtGcEFaNENQVTZub2NseDdsbkFmNGNubWE3VjVyTWZuTEwzclRYTFVTV3ctREtEOUlPNkdNT1R6cTVjYXAxX1ptdjRpNzBUSGsyRG80dWY0YmRHVnh1M2YxVUpnZWNPbk9NMTlSNWNoMm10MjdZczdkWncwRmtwYTc2RjdqMGdJRmxBTUpfV3YxQy1vMDZKa2lkbUppbmh3eFY2QkV0NHpzbTQ0VQ?oc=5",
+      "source": "scanx.trade",
+      "category": "GCC Cement",
       "keywords": "Merger",
-      "sector": "Cement",
+      "sector": "General",
       "dealType": "Merger",
       "value": "",
       "date": "Dec 22, 2026",
-      "dateISO": "2026-12-22T06:07:18"
+      "dateISO": "2026-12-22T08:13:56"
     },
     {
       "title": "EQS-News: Glow Holdings Outlines Plan to Develop and Commercialize Newly Acquired Quantum Stratos Mining Software for U.S. and Latin American Markets - Finanzen.ch",
@@ -2734,84 +2760,6 @@
       "value": "",
       "date": "Nov 23, 2026",
       "dateISO": "2026-11-23T21:20:22"
-    },
-    {
-      "title": "Infra.Market to merge into Shalimar Paints through share-swap deal - ET Realty",
-      "summary": "Infra.Market to merge into Shalimar Paints through share-swap deal ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc200Mm11bHlHVUVsLXhrSUc0VVUyUV8tNldJSUxlWS1kckEzNGxfMXY1X1EzV2szNUxVWXE0bV9WYzhvVlB3VWJ1akVXRlhaMGNlNDdLN1dCWmVyRlE0b3ZRUUs4WEE1bjNsVmxZV3Zqdk5BaXN1UzctTDh1aEJlYW5TSmR5N2thdkhjMzdtVExtTUNjZXRWWTZEdkRNSkRyUG5nOFJYN3JJZm5ZQTl4NC0yOHcxNmJ1U25fTXJXTEJOS3RkbkNyV2ZhbVfSAdIBQVVfeXFMT0dWUUhCR0FVM1o5X1h5S2JiMnRzTHVHeWJXUTNGY0cyaUJPTHl0VlRYeHZtSVhLeWZoVzE2cERxMkFkWUlEN1Z6b3ZVTHRaUTYtT1pKOFhYSGh5aG83LTlyN1FMOWZNa0ZoQXdwaWJXS0tSMGIyU005RXZBSDkzbktja3UtQUc5bjhwOVN1QTI1cDZwMG5pYXBWb3J3NkdsUThtVzRaSVpjQTI4bGg2NGpMQUdtZEE2aWxMbVNVemppc1dYM1R3bTJQMU5oVWVxeUFB?oc=5",
-      "source": "ET Realty",
-      "category": "Aggregates Industry",
-      "keywords": "",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 23, 2026",
-      "dateISO": "2026-11-23T14:24:14"
-    },
-    {
-      "title": "WaFd Bank Merger Wins OCC Approval; Holdco Merger Approvals Pending - TradingView",
-      "summary": "WaFd Bank Merger Wins OCC Approval; Holdco Merger Approvals Pending TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYlFjQkFzTVZoMVVRYUhtSTFXOWRsaHlBaF9pa2J2dFpDVjBrdUZEbUtnVlgyNnByS3N2SEhrc3VoenQwVGNza285Y1hSamZHY0pyMUhhdkpKWFctOGppOEFTdWxpTWY0enFyNHdyLWRPa1hHMWFCd2RSdFFEaUtEcjZkUWJTYnVpa1JnbFNMZFFNQV80RUVlRmF5d3VwTjFQZjhkS1QyRnpENTI5ZENfTjlGLVhBclBxVW9SYnNDRjd6em5OR2JB?oc=5",
-      "source": "TradingView",
-      "category": "Cemex",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 23, 2026",
-      "dateISO": "2026-11-23T08:00:00"
-    },
-    {
-      "title": "Weekly Recap: Merger financing conditions and Q1 loss, cash, R&D halt - TradingView",
-      "summary": "Weekly Recap: Merger financing conditions and Q1 loss, cash, R&D halt TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnhGRTgwdWFRbEUzaW1OZ0NpbWNSMTVHYWVmVkM1UEF3bWI4VERSdVY1Q1M3elJtZmJZa2N2aUhCTzlYUEU4M09BY09vRC1XQXhpLWZfT1hrTHFINEVGSmZnaU5zcFZRTzA5TE54R1M1aUhsM2N4M3MwbVFoemp1TTFsOXB6bVAxd051bkpoNVE1a3d0eWZIcm92UGJzcUlGa2kwYnZhODVhaDRHbG5veEUyU3phTnlKaF9qNUVCRTJzX2tnWHY0?oc=5",
-      "source": "TradingView",
-      "category": "Cemex",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 23, 2026",
-      "dateISO": "2026-11-23T08:00:00"
-    },
-    {
-      "title": "Weekly Recap: Synaptics merger approval and Pennsylvania factory sale - TradingView",
-      "summary": "Weekly Recap: Synaptics merger approval and Pennsylvania factory sale TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXYzcXFEMThXdC1OU3hFNXhUVk9DaUFhbWsxZlhGV2trQXNvVk9lMnJxTi1Ld3VURTVPcEx5Yzg2NzRfVWdmU1JFU2MwSEpRUGI0RWZubjdYTjZRbU01RldPMG9qbU5USFlhWTBnamd4WXBCRm9JcG9fYWdXejhhcDd1QVdRaDVOSzZrX1RIdVM4ZzRDNnV3aHZ6R1c1R3dRVWdWaUVENWcyekY4bEJuMVAwdE9hc2hYbXJJenlqSTB5YzFTaGtkVzB3?oc=5",
-      "source": "TradingView",
-      "category": "Cemex",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 23, 2026",
-      "dateISO": "2026-11-23T08:00:00"
-    },
-    {
-      "title": "Supreme Court Dismisses Appeal Against Land Acquisition for Limestone Quarrying; Declaration Under Section 6(1) of Land Acquisition Act 1894 Held Conclusive Without Proof of Colorable Exercise - Lawtext",
-      "summary": "Supreme Court Dismisses Appeal Against Land Acquisition for Limestone Quarrying; Declaration Under Section 6(1) of Land Acquisition Act 1894 Held Conclusive Without Proof of Colorable Exercise Lawtext",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JMVJOV1B5VTVCZVdSOHFyVGNvNFIzVnNZamRyZFBVNUtDV3ROOHByQ283V3hBMmpoa2pINHJTODNfU3JYWWp2Z2FwamN3dVhTSXMxbUIyRDAxeGI4Sm5ZVWhYZm5JUQ?oc=5",
-      "source": "Lawtext",
-      "category": "Cement Industry",
-      "keywords": "Acquired",
-      "sector": "Aggregates",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 23, 2026",
-      "dateISO": "2026-11-23T08:00:00"
-    },
-    {
-      "title": "A merger could take this smallcap\u2019s sales near RS 20,000 cr\u2014and bring in Ashish Kacholia - The Financial Express",
-      "summary": "A merger could take this smallcap\u2019s sales near RS 20,000 cr\u2014and bring in Ashish Kacholia The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnhCUzhuYW5qVFVVWWZQWmFoVkZCajlDTkNwdHlDUlhsWE5UZ3doTWk5Y0dyeFBZbUxvaW1KQWFiNTJRa3VjTkZCS3RqbXRPUG44UFdDU1BIa3RPdkxINFJPam1LWGVkbS13YTlHYzhBUlIxVVlEbmVjcWtFV2NkMjFVd25WS2V1R0phVlhwWHRoX0hzMlRHV2ZlNVg1Y1NHQUpwdUtTUkY2SFJQSkEtTjRuaXZUUUxyT3dvaXpnYlJFSjBVVVd4X09BTTdtRnA3cVZ5OWRtTGJRRlpTa2FnQjBWZ9IB6gFBVV95cUxOS2NQZWVJYW5CQ0E3YzhHLWl3WnpZZ3dfdmY4Mlp0RWJLX21hbjhOYkI2c2gtanNIUXBiaTYxLWFDangzOC1GRGxVMF9IdjVvQnp6d19VY0ZYc2JrbXhhVzF1VXIxRHJ3Q3hRSTZWbVUzUDVmeHBSMy1oVkdCMkpUVTVaZlljMzdMem9NcWtpRjdwWlNGS2lLTzRjQ0EyRDZGS0lTZXdDOEpTWnhFdjFhejl6OE1ucTQzVWN5d1hVVDc3Nkw2d05MOGM3bmJqMzVpQnhvc0JDTm1FR0FfUGhSWjRBazJHcFB3LVE?oc=5",
-      "source": "The Financial Express",
-      "category": "Ready-Mix Industry",
-      "keywords": "Merger",
-      "sector": "General",
-      "dealType": "Merger",
-      "value": "",
-      "date": "Nov 22, 2026",
-      "dateISO": "2026-11-22T23:50:00"
     }
   ]
 }
