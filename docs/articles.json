@@ -1,10 +1,36 @@
 {
-  "fetchedAt": "2026-12-28T23:10:17.241671",
-  "totalArticles": 197,
+  "fetchedAt": "2026-12-29T20:36:05.956731",
+  "totalArticles": 199,
   "newToday": 24,
-  "duplicatesRemoved": 18,
+  "duplicatesRemoved": 21,
   "archiveDays": 30,
   "articles": [
+    {
+      "title": "Heidelberg Materials Australia to acquire Midway Concrete - OwnedCore",
+      "summary": "Heidelberg Materials Australia to acquire Midway Concrete OwnedCore",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzl0YXlWa2hQd2stQmV6NDg4d3RYdVRvb0hvM0JsZUt5RlIxb2Zhd1NDdk1PTVg0bkU1b2ZWcFF4YnlKTTROYXJWekJibjJhTFBMc2dXeV9PeTEtOThUS2lDamtCZFd3TS1nR3R1Q0FqMDF4TTBhZ2hpakNVX2l6cUdHV20xc3QxU0VLaW1Ob3k3dnc?oc=5",
+      "source": "OwnedCore",
+      "category": "Heidelberg Materials",
+      "keywords": "Acquired, To Acquire",
+      "sector": "General",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 28, 2026",
+      "dateISO": "2026-12-28T19:41:41"
+    },
+    {
+      "title": "Holcim Divestment - Manila Standard",
+      "summary": "Holcim Divestment Manila Standard",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQZmtTNUNXb2hOQ20zLS1HbUlCWlJYcDAxeGgxVEhNSnZMR3laN3kzOFdHRFl0dnVfXzVOVnZNRzdFd3FIWHNnaE5sTXd4RWZZQ0J6X3BGMUVIUEtQTV9zeV9n?oc=5",
+      "source": "Manila Standard",
+      "category": "Holcim",
+      "keywords": "Divest",
+      "sector": "General",
+      "dealType": "Divestiture",
+      "value": "",
+      "date": "Dec 28, 2026",
+      "dateISO": "2026-12-28T10:34:26"
+    },
     {
       "title": "Grassroot Football, Skills Acquisition Take Centre Stage as Dangote Cement Ibese Celebrates Host Communities - THISDAYLIVE",
       "summary": "Grassroot Football, Skills Acquisition Take Centre Stage as Dangote Cement Ibese Celebrates Host Communities THISDAYLIVE",
@@ -212,6 +238,19 @@
       "value": "",
       "date": "Dec 21, 2026",
       "dateISO": "2026-12-21T10:00:00"
+    },
+    {
+      "title": "Top Democrats warn Nvidia\u2019s $13 billion deal could cement its AI dominance - The Washington Post",
+      "summary": "Top Democrats warn Nvidia\u2019s $13 billion deal could cement its AI dominance The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
+      "source": "The Washington Post",
+      "category": "Cement Industry",
+      "keywords": "",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "$13.00B",
+      "date": "Dec 21, 2026",
+      "dateISO": "2026-12-21T08:00:00"
     },
     {
       "title": "National Cement Co Board To Discuss & Approve Acquisition Offer By Al Ghurair Investment - TradingView",
@@ -1111,6 +1150,19 @@
       "dateISO": "2026-12-09T09:35:59"
     },
     {
+      "title": "West China Cement completes takeover of South Africa\u2019s AfriSam - Green Building Africa",
+      "summary": "West China Cement completes takeover of South Africa\u2019s AfriSam Green Building Africa",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2pQVFliSm45N2hodTdXdkpyVWxVVXRwTkVUMFUtVThnN0RXNUc2Q3I0N2dwNlBXeV8xNi1HbVNQTkppdHgzVVNFcm5NQmtERld1QmJFT3ZQTjdtSGpWTHVJR3BaeGI1azBfbzFXMUJMeldDZGh5QmFBc0RkZ0FOcUlUd3dIMl9vdGY5cmtfZEhNekNGbVJObWZjR1otR1FGa3c?oc=5",
+      "source": "Green Building Africa",
+      "category": "Cement Industry",
+      "keywords": "Takeover",
+      "sector": "Cement",
+      "dealType": "Acquisition",
+      "value": "",
+      "date": "Dec 09, 2026",
+      "dateISO": "2026-12-09T08:00:00"
+    },
+    {
       "title": "Swedish Orient Line moves into coasters with six-ship acquisition - Splash247",
       "summary": "Swedish Orient Line moves into coasters with six-ship acquisition Splash247",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjNqX0tLTnJEbmJ3OGJOUVNDcTZsNUpBZUt3VU1qSFRxUVdMVVBqWm9Kc3hDRmpoemVKS1FyTFBOT0QwN250d2o0WDVmQXVvN0ZEWXhaeEU3SGg2aURwRnFnWGJOZks2eVN0c210d0IwRFFsZHVtX3BjLUdFR0t1Nmt2WHFHaXFNMXlJSFlPSG83QQ?oc=5",
@@ -1499,19 +1551,6 @@
       "value": "",
       "date": "Dec 04, 2026",
       "dateISO": "2026-12-04T15:18:43"
-    },
-    {
-      "title": "West China Cement completes R2.5B takeover of South Africa's AfriSam - Dealroom",
-      "summary": "West China Cement completes R2.5B takeover of South Africa's AfriSam Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHh2MkNURElPU3lGYnhmYlNYRWh2OEU1ZnJHdjI3TE02T0VMVFEweU01LVZjOUh6RTVpcEpvX3RiZERzZksxa3RMSGtQRHZTRW1QWEdGVXZLcldRbnd2WmtWcGsxUlA2RXBDV0pJeG9rTU8yWlN3VWE4SkoxV3BiaHRNb2U5TjdMY1RMQVNUYlhPOTNxbHdqYmZvSjVjTlh4QV9kUg?oc=5",
-      "source": "Dealroom",
-      "category": "Cement Industry",
-      "keywords": "Takeover",
-      "sector": "Cement",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Dec 04, 2026",
-      "dateISO": "2026-12-04T09:58:41"
     },
     {
       "title": "Zalando SE (ZAL) Reports Managerial Insider Acquisition - TradingView",
@@ -2552,19 +2591,6 @@
       "value": "",
       "date": "Nov 30, 2026",
       "dateISO": "2026-11-30T05:00:00"
-    },
-    {
-      "title": "Aquatic Capital Management LLC Acquires 672,019 Shares of Crh Plc $CRH - MarketBeat",
-      "summary": "Aquatic Capital Management LLC Acquires 672,019 Shares of Crh Plc $CRH MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTEJVelhrVV9SX1ZHV0JMUGNVc1c0TGU1cEh1UTMxeFZYSjJ4VkJlV2hZUDJTeWxTeHZzMGpRVmp3X0pkRWhwX3M3Q2MyWEJ5dmR3S1YwMzRubUxURWlSaWx0bk5oYVF3UEJMWVhHQ19BbUcyVHdUS2NhOWdTY1N3Uy1ud1hieG9EQ0ZIa2tMOS0ta3dxdXlzeHJlbFhrTjhxRVI1V3YzV1k0empLMmZNRjBDWjFUZFJxTTlJSXFPRU8yOFU0cVB5eQ?oc=5",
-      "source": "MarketBeat",
-      "category": "CRH",
-      "keywords": "Acquired",
-      "sector": "General",
-      "dealType": "Acquisition",
-      "value": "",
-      "date": "Nov 29, 2026",
-      "dateISO": "2026-11-29T08:23:42"
     }
   ]
 }
